@@ -1,0 +1,1541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Kim Paper No. 1 - English Edition A4 Sample (Dec 24, 2026)</title>
+<style>
+  @page {
+    size: A4 portrait;
+    margin: 0;
+  }
+  @font-face {
+    font-family: 'GrenzeGotisch';
+    src: url('assets/fonts/GrenzeGotisch-VF.ttf') format('truetype');
+    font-weight: 100 900;
+    font-style: normal;
+  }
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  html, body {
+    width: 210mm;
+    height: 297mm;
+    background: #FFFFFF;
+    color: #1E293B;
+    font-family: 'Noto Sans CJK KR', 'NanumGothic', sans-serif;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .page > * { flex-shrink: 0; }
+  .page {
+    width: 210mm;
+    height: 297mm;
+    padding: 4.5mm 8mm 4mm 8mm;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+    background: #FFFFFF;
+  }
+
+  /* 1. MASTHEAD: Readable New York Times Classic Style on White */
+  .masthead {
+    background: #FFFFFF;
+    color: #111111;
+    padding-top: 0.4mm;
+  }
+  .nyt-top-rule {
+    border-top: 0.6pt solid #111111;
+    margin-bottom: 0.4mm;
+  }
+  .masthead-banner {
+    display: grid;
+    grid-template-columns: 45mm 1fr 45mm;
+    align-items: center;
+    padding: 0.3mm 0 0.2mm 0;
+  }
+  .mast-left, .mast-right {
+    display: flex;
+    align-items: center;
+    font-family: 'Noto Serif CJK KR', 'NanumMyeongjo', serif;
+    color: #111111;
+  }
+  .mast-left { justify-content: flex-start; }
+  .mast-right { justify-content: flex-end; }
+  .ear {
+    border: 0.7pt solid #111111;
+    padding: 0.7mm 2mm;
+    text-align: center;
+    font-size: 6.8pt;
+    font-weight: 700;
+    line-height: 1.3;
+    letter-spacing: 0.2px;
+  }
+  .ear .ear-small {
+    display: block;
+    font-family: 'Noto Serif CJK KR', Georgia, serif;
+    font-size: 6.2pt;
+    letter-spacing: 1.3px;
+    font-weight: 600;
+  }
+  .mast-title {
+    font-family: 'GrenzeGotisch', Georgia, serif;
+    font-size: 32pt;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    line-height: 0.98;
+    color: #111111;
+    text-align: center;
+    padding-bottom: 0.5mm;
+  }
+  .nyt-double-rule {
+    border-top: 1.6pt solid #111111;
+    border-bottom: 0.6pt solid #111111;
+    height: 1.1mm;
+    margin-top: 0.5mm;
+  }
+  .meta-bar {
+    background: #FFFFFF;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    padding: 0.9mm 0.5mm 0.8mm 0.5mm;
+    font-family: 'Noto Serif CJK KR', 'NanumMyeongjo', serif;
+    font-size: 7.7pt;
+    font-weight: 600;
+    color: #111111;
+    border-bottom: 0.6pt solid #111111;
+  }
+  .meta-bar span:nth-child(1) { text-align: left; }
+  .meta-bar span:nth-child(2) { text-align: center; }
+  .meta-bar span:nth-child(3) { text-align: right; }
+
+
+  /* v3: today info strip */
+  .today-strip {
+    display: grid;
+    grid-template-columns: 1.05fr 1.15fr 1.1fr;
+    gap: 2.2mm;
+    margin-top: 1.8mm;
+  }
+  .today-card {
+    border-radius: 7px;
+    padding: 1.1mm 2mm 1.2mm 2mm;
+    border: 0.9pt solid #F59E0B;
+    background: #FFFBF2;
+  }
+  .today-card.teal { border-color: #0D9488; background: #F0FDFA; }
+  .today-card.cream { border-color: #E87A1E; background: #FEF3C7; }
+  .today-label {
+    font-size: 7.2pt;
+    font-weight: 900;
+    color: #C25E0A;
+    margin-bottom: 0.5mm;
+    display: flex;
+    align-items: center;
+    gap: 1mm;
+  }
+  .today-card.teal .today-label { color: #0F766E; }
+  .today-card p {
+    font-size: 6.6pt;
+    line-height: 1.28;
+    color: #1E293B;
+    word-break: keep-all;
+  }
+  .today-card .han { font-family: 'Noto Serif CJK KR', serif; font-weight: 700; }
+
+  /* v3: photos */
+  .article-cols p { break-inside: avoid; }
+  .moon-photo {
+    float: right;
+    display: block;
+    background: #FFFFFF;
+    position: relative;
+    z-index: 1;
+    width: 24mm;
+    margin: 0 0 1mm 2mm;
+    text-align: center;
+  }
+  .moon-photo img {
+    width: 24mm;
+    height: 24mm;
+    object-fit: cover;
+    border-radius: 4px;
+    border: 0.8pt solid #E87A1E;
+    display: block;
+  }
+  .photo-cap {
+    font-size: 5.9pt;
+    line-height: 1.25;
+    color: #475569;
+    margin-top: 0.5mm;
+    word-break: keep-all;
+  }
+  .seal-photo {
+    margin-top: 1.4mm;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+  .seal-photo img {
+    width: 100%;
+    flex: 1;
+    min-height: 14mm;
+    max-height: 19mm;
+    object-fit: cover;
+    object-position: 60% 55%;
+    border-radius: 5px;
+    border: 0.8pt solid #0D9488;
+    display: block;
+  }
+
+  /* 2. WEATHER STRIP (Dragonite Warm Cream + Orange + Teal) */
+  .weather-strip {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #FFFBF2;
+    border: 1.1pt solid #E87A1E;
+    border-radius: 8px;
+    padding: 1.4mm 3mm;
+    margin-top: 2mm;
+    font-size: 7.8pt;
+  }
+  .weather-left {
+    display: flex;
+    align-items: center;
+    gap: 2mm;
+    font-weight: 600;
+    color: #1E293B;
+  }
+  .w-badge {
+    background: #E87A1E;
+    color: #FFFFFF;
+    font-weight: 900;
+    font-size: 7.3pt;
+    padding: 0.5mm 2.2mm;
+    border-radius: 5px;
+    white-space: nowrap;
+  }
+  .w-tip {
+    background: #0F766E;
+    color: #FFFFFF;
+    font-size: 7.4pt;
+    font-weight: 700;
+    padding: 0.5mm 2.4mm;
+    border-radius: 5px;
+    white-space: nowrap;
+  }
+
+  /* 3. TOP NEWS + SIDEBAR */
+  .top-section {
+    display: grid;
+    grid-template-columns: 125mm 1fr;
+    gap: 3mm;
+    margin-top: 1.6mm;
+  }
+  .main-story {
+    background: #FFFFFF;
+    border: 1.1pt solid #F5D0A9;
+    border-top: 2.5pt solid #E87A1E;
+    border-radius: 9px;
+    padding: 1.8mm 3mm;
+    display: flex;
+    flex-direction: column;
+  }
+  .kicker-row {
+    display: flex;
+    align-items: center;
+    gap: 2mm;
+    margin-bottom: 1mm;
+  }
+  .kicker {
+    background: #E87A1E;
+    color: #FFFFFF;
+    font-size: 7pt;
+    font-weight: 800;
+    padding: 0.4mm 2.2mm;
+    border-radius: 99px;
+  }
+  .kicker-tag {
+    background: #CCFBF1;
+    color: #0F766E;
+    font-size: 6.8pt;
+    font-weight: 900;
+    padding: 0.4mm 2mm;
+    border-radius: 99px;
+    border: 0.6pt solid #0D9488;
+  }
+  .headline {
+    font-family: 'Noto Serif CJK KR', 'NanumMyeongjo', serif;
+    font-size: 13.4pt;
+    font-weight: 900;
+    line-height: 1.2;
+    letter-spacing: -0.3px;
+    color: #1E293B;
+    margin-bottom: 0.8mm;
+  }
+  .subhead {
+    font-size: 7.9pt;
+    font-weight: 700;
+    color: #C25E0A;
+    margin-bottom: 1.6mm;
+    padding-bottom: 1.2mm;
+    border-bottom: 0.7pt dashed #F59E0B;
+  }
+  .article-cols {
+    column-count: 2;
+    column-gap: 3.8mm;
+    column-rule: 0.6pt solid #FDE68A;
+    font-size: 7.8pt;
+    line-height: 1.38;
+    text-align: left;
+    word-break: keep-all;
+    color: #1E293B;
+    margin-bottom: 1.8mm;
+  }
+  .article-cols p {
+    margin-bottom: 1.2mm;
+    text-indent: 0.4em;
+  }
+  .article-cols p:last-child { margin-bottom: 0; }
+  .sub-boxes {
+    display: grid;
+    grid-template-columns: 1fr 1.15fr;
+    gap: 2.2mm;
+    margin-top: auto;
+  }
+  .sub-box {
+    border-radius: 7px;
+    padding: 1.2mm 2.2mm;
+    background: #FFFBF2;
+    border: 0.9pt solid #F59E0B;
+  }
+  .sub-box.teal-accent {
+    background: #F0FDFA;
+    border: 0.9pt solid #0D9488;
+  }
+  .sub-box-title {
+    font-size: 7.8pt;
+    font-weight: 900;
+    color: #C25E0A;
+    margin-bottom: 0.8mm;
+  }
+  .sub-box.teal-accent .sub-box-title {
+    color: #0F766E;
+  }
+  .sub-box p, .sub-box li {
+    font-size: 7.3pt;
+    line-height: 1.38;
+    word-break: keep-all;
+    color: #1E293B;
+  }
+  .sub-box ol { padding-left: 3.3mm; }
+  .sub-box li { margin-bottom: 0.3mm; }
+
+  /* SIDEBAR: Dragonite Pokedex Friend Card + Mini News */
+  .sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 2.2mm;
+  }
+  .pokedex-card {
+    border: 1.2pt solid #E87A1E;
+    border-radius: 9px;
+    overflow: hidden;
+    background: #FFFFFF;
+  }
+  .pokedex-head {
+    background: linear-gradient(95deg, #E87A1E 0%, #F59E0B 100%);
+    color: #FFFFFF;
+    padding: 1.2mm 2.4mm;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .pokedex-title {
+    font-size: 8pt;
+    font-weight: 900;
+  }
+  .pokedex-badges {
+    display: flex;
+    gap: 1mm;
+    align-items: center;
+  }
+  .p-no {
+    background: #FEF3C7;
+    color: #9A3412;
+    font-size: 6.7pt;
+    font-weight: 900;
+    padding: 0.2mm 1.5mm;
+    border-radius: 99px;
+  }
+  .p-type {
+    background: #0F766E;
+    color: #FFFFFF;
+    font-size: 6.5pt;
+    font-weight: 800;
+    padding: 0.2mm 1.5mm;
+    border-radius: 99px;
+  }
+  .pokedex-body {
+    padding: 1.4mm 2.2mm 1.8mm 2.2mm;
+    text-align: center;
+    background: #FFFDF9;
+  }
+  .friend-img-wrap {
+    width: 100%;
+    height: 19mm;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0.6mm;
+  }
+  .friend-img-wrap img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+  }
+  .friend-name {
+    font-size: 8.8pt;
+    font-weight: 900;
+    color: #1E293B;
+    margin-bottom: 0.5mm;
+  }
+  .friend-desc {
+    font-size: 7.2pt;
+    line-height: 1.35;
+    word-break: keep-all;
+    color: #334155;
+  }
+
+  .mini-card {
+    border: 1.1pt solid #99F6E4;
+    border-radius: 9px;
+    padding: 1.8mm 2.4mm;
+    background: #F0FDFA;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+  }
+  .mini-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1mm;
+    padding-bottom: 0.8mm;
+    border-bottom: 0.8pt solid #0D9488;
+  }
+  .mini-label {
+    font-size: 7.9pt;
+    font-weight: 900;
+    color: #0F766E;
+  }
+  .mini-tag {
+    background: #FEF3C7;
+    color: #9A3412;
+    font-size: 6.7pt;
+    font-weight: 900;
+    padding: 0.2mm 1.6mm;
+    border-radius: 99px;
+    border: 0.5pt solid #E87A1E;
+  }
+  .mini-news-title {
+    font-family: 'Noto Serif CJK KR', serif;
+    font-size: 8.4pt;
+    font-weight: 900;
+    line-height: 1.25;
+    color: #1E293B;
+    margin-bottom: 0.8mm;
+    word-break: keep-all;
+  }
+  .mini-news-body {
+    font-size: 7.25pt;
+    line-height: 1.38;
+    color: #334155;
+    word-break: keep-all;
+  }
+
+  /* 4. MIDDLE PENCIL PLAY ZONE */
+  .play-section {
+    margin-top: 1.6mm;
+    display: grid;
+    grid-template-columns: 115mm 1fr;
+    gap: 3mm;
+  }
+  .play-card {
+    border: 1.2pt solid #0D9488;
+    border-radius: 9px;
+    overflow: hidden;
+    background: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+  }
+  .play-card.orange-frame {
+    border-color: #E87A1E;
+  }
+  .play-head {
+    background: #0F766E;
+    color: #FFFFFF;
+    padding: 1.1mm 2.6mm;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .play-card.orange-frame .play-head {
+    background: #E87A1E;
+  }
+  .play-title {
+    font-size: 8.1pt;
+    font-weight: 900;
+  }
+  .play-hint {
+    background: #FEF3C7;
+    color: #9A3412;
+    font-size: 6.7pt;
+    font-weight: 900;
+    padding: 0.25mm 1.8mm;
+    border-radius: 99px;
+  }
+  .play-body {
+    padding: 1.4mm 2.2mm;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .hidden-wrap {
+    display: grid;
+    grid-template-columns: 73mm 1fr;
+    gap: 2.2mm;
+    align-items: stretch;
+  }
+  .hidden-img-box {
+    border: 1pt solid #E87A1E;
+    border-radius: 6px;
+    overflow: hidden;
+    height: 32mm;
+    background: #FFFBF2;
+  }
+  .hidden-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .hidden-list-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-size: 7.5pt;
+  }
+  .hidden-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8mm;
+  }
+  .hidden-list li {
+    display: flex;
+    align-items: center;
+    gap: 1.3mm;
+    font-weight: 700;
+    color: #1E293B;
+  }
+  .chk {
+    display: inline-block;
+    width: 3.1mm;
+    height: 3.1mm;
+    border: 1.1pt solid #E87A1E;
+    background: #FFFBF2;
+    border-radius: 2px;
+    flex-shrink: 0;
+  }
+  .hidden-score {
+    background: #F0FDFA;
+    border: 0.8pt solid #0D9488;
+    border-radius: 5px;
+    padding: 1mm 1.4mm;
+    display: flex;
+    flex-direction: column;
+    gap: 0.7mm;
+    font-size: 7.1pt;
+    font-weight: 800;
+    color: #0F766E;
+  }
+  .maze-box {
+    height: 32mm;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .maze-box svg {
+    max-width: 100%;
+    max-height: 100%;
+  }
+
+  /* 5. POKEMON & SCIENCE QUIZ CORNER */
+  .quiz-section {
+    margin-top: 1.6mm;
+    border: 1.2pt solid #E87A1E;
+    border-radius: 9px;
+    overflow: hidden;
+    background: #FFFBF2;
+  }
+  .quiz-head {
+    background: #1E293B;
+    color: #FFFFFF;
+    padding: 1.1mm 3mm;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .quiz-head-left {
+    display: flex;
+    align-items: center;
+    gap: 2mm;
+  }
+  .quiz-title {
+    font-size: 8.2pt;
+    font-weight: 900;
+    color: #FDE68A;
+  }
+  .quiz-sub {
+    font-size: 7pt;
+    color: #E2E8F0;
+    font-weight: 600;
+  }
+  .quiz-ans {
+    font-size: 6.3pt;
+    color: #CBD5E1;
+    font-weight: 600;
+  }
+  .quiz-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.2mm 3mm;
+    padding: 1.2mm 2.8mm;
+  }
+  .q-item {
+    background: #FFFFFF;
+    border: 0.8pt solid #F5D0A9;
+    border-radius: 6px;
+    padding: 1.1mm 2mm;
+  }
+  .q-top {
+    display: flex;
+    align-items: baseline;
+    gap: 1.3mm;
+    margin-bottom: 0.7mm;
+  }
+  .q-badge {
+    font-size: 6.4pt;
+    font-weight: 900;
+    padding: 0.2mm 1.4mm;
+    border-radius: 4px;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  .q-badge.poke {
+    background: #E87A1E;
+    color: #FFFFFF;
+  }
+  .q-badge.sci {
+    background: #0F766E;
+    color: #FFFFFF;
+  }
+  .q-text {
+    font-size: 7.45pt;
+    font-weight: 800;
+    color: #1E293B;
+    line-height: 1.28;
+    word-break: keep-all;
+  }
+  .q-opts {
+    display: flex;
+    gap: 3.5mm;
+    font-size: 7.3pt;
+    font-weight: 600;
+    color: #334155;
+    padding-left: 1mm;
+  }
+
+  /* 6. BOTTOM LEARNING & TRACING (3 COLUMNS) */
+  .learn-section {
+    display: grid;
+    grid-template-columns: 1.08fr 1fr 1fr;
+    gap: 2.8mm;
+    margin-top: 1.6mm;
+  }
+  .learn-card {
+    border: 1.1pt solid #E87A1E;
+    border-radius: 9px;
+    overflow: hidden;
+    background: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+  }
+  .learn-card.teal-card {
+    border-color: #0D9488;
+  }
+  .learn-head {
+    background: #FEF3C7;
+    border-bottom: 1pt solid #E87A1E;
+    padding: 1mm 2.4mm;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .learn-card.teal-card .learn-head {
+    background: #CCFBF1;
+    border-bottom-color: #0D9488;
+  }
+  .learn-title {
+    font-size: 7.9pt;
+    font-weight: 900;
+    color: #9A3412;
+  }
+  .learn-card.teal-card .learn-title {
+    color: #0F766E;
+  }
+  .learn-pill {
+    background: #E87A1E;
+    color: #FFFFFF;
+    font-size: 6.4pt;
+    font-weight: 900;
+    padding: 0.2mm 1.5mm;
+    border-radius: 99px;
+  }
+  .learn-card.teal-card .learn-pill {
+    background: #0F766E;
+  }
+  .learn-body {
+    padding: 1.2mm 2.3mm;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+  }
+  .proverb-box {
+    background: #FFFBF2;
+    border: 0.7pt solid #F59E0B;
+    border-radius: 5px;
+    padding: 1.1mm 1.8mm;
+    margin-bottom: 1.2mm;
+  }
+  .proverb-phrase {
+    font-family: 'Noto Serif CJK KR', serif;
+    font-size: 8.3pt;
+    font-weight: 900;
+    color: #1E293B;
+    margin-bottom: 0.3mm;
+  }
+  .proverb-desc {
+    font-size: 6.95pt;
+    line-height: 1.32;
+    color: #1E293B;
+    word-break: keep-all;
+  }
+  .vocab-item {
+    font-size: 6.95pt;
+    line-height: 1.32;
+    margin-bottom: 0.6mm;
+    color: #334155;
+    word-break: keep-all;
+  }
+  .vocab-item:last-child { margin-bottom: 0; }
+  .vocab-word { font-weight: 900; color: #C25E0A; }
+
+  .trace-note {
+    font-size: 6.7pt;
+    color: #475569;
+    margin-bottom: 1.2mm;
+    font-weight: 600;
+  }
+  .kr-lines {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5mm;
+    flex: 1;
+    justify-content: center;
+  }
+  .kr-line {
+    position: relative;
+    height: 9.6mm;
+    border-top: 0.8pt solid #0D9488;
+    border-bottom: 0.8pt solid #0D9488;
+    display: flex;
+    align-items: center;
+    padding-left: 2mm;
+    background: linear-gradient(to bottom, transparent 49%, #CCFBF1 49%, #CCFBF1 51%, transparent 51%);
+  }
+  .kr-trace-text {
+    font-family: 'Noto Sans CJK KR', sans-serif;
+    font-size: 12.6pt;
+    font-weight: 700;
+    color: #C2C9D2;
+    letter-spacing: 0.8px;
+    line-height: 1;
+  }
+
+  .en-lines {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5mm;
+    flex: 1;
+    justify-content: center;
+  }
+  .en-line {
+    position: relative;
+    height: 9.6mm;
+    padding-left: 2mm;
+  }
+  .en-line .l-top {
+    position: absolute; left: 0; right: 0; top: 1.1mm;
+    border-top: 0.7pt solid #F5B87A;
+  }
+  .en-line .l-mid {
+    position: absolute; left: 0; right: 0; top: 4.0mm;
+    border-top: 0.7pt dashed #F5B87A;
+  }
+  .en-line .l-base {
+    position: absolute; left: 0; right: 0; top: 6.9mm;
+    border-top: 1pt solid #E87A1E;
+  }
+  .en-line .l-desc {
+    position: absolute; left: 0; right: 0; top: 9.2mm;
+    border-top: 0.6pt solid #FDE68A;
+  }
+  .en-trace-text {
+    position: absolute;
+    left: 2mm;
+    top: 2.6mm;
+    z-index: 2;
+    font-family: 'Noto Sans CJK KR', Arial, sans-serif;
+    font-size: 12.6pt;
+    font-weight: 600;
+    color: #C2C9D2;
+    letter-spacing: 0.5px;
+    line-height: 1;
+  }
+
+  /* 7. FOOTER */
+  .footer {
+    margin-top: 1.3mm;
+    border-top: 1.4pt solid #E87A1E;
+    padding-top: 0.9mm;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 3mm;
+    font-size: 6.7pt;
+    line-height: 1.35;
+    color: #475569;
+  }
+  .footer-memo strong { color: #1E293B; }
+  .footer-page {
+    background: #1E293B;
+    color: #FDE68A;
+    font-weight: 900;
+    font-size: 7pt;
+    padding: 0.4mm 2mm;
+    border-radius: 4px;
+    white-space: nowrap;
+  }
+
+  /* ===== v4 layout optimization ===== */
+  .page { padding: 4mm 8mm 3.5mm 8mm; justify-content: space-between; gap: 0; }
+  .mast-title { font-size: 30pt; }
+  .weather-strip { margin-top: 0; }
+  .today-strip { margin-top: 0; }
+  .today-card p { font-size: 6.9pt; line-height: 1.34; }
+  .top-section { margin-top: 0; align-items: stretch; grid-template-columns: 124mm 1fr; }
+  .main-story { padding: 2mm 3mm 2.2mm 3mm; }
+
+  /* article explicit columns */
+  .article-cols {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 4.2mm;
+    column-count: auto;
+    flex: 1;
+    font-size: 7.9pt;
+    line-height: 1.42;
+    margin-bottom: 2mm;
+    position: relative;
+  }
+  .article-cols::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 0.5mm; bottom: 0.5mm;
+    border-left: 0.6pt solid #FDE68A;
+  }
+  .article-col { display: flex; flex-direction: column; }
+  .article-cols p { margin-bottom: 1.4mm; }
+  .moon-photo {
+    float: none;
+    align-self: center;
+    width: 30mm;
+    margin: auto 0;
+    padding-top: 1mm;
+  }
+  .moon-photo img { width: 30mm; height: 30mm; object-fit: cover; }
+  .sub-boxes { margin-top: 0; }
+
+  /* sidebar */
+  .sidebar { display: grid; grid-template-rows: auto 1fr; gap: 2.2mm; }
+  .pokedex-body {
+    padding: 1.2mm 2.2mm 1.6mm 2.2mm;
+    display: grid;
+    grid-template-columns: 27mm 1fr;
+    column-gap: 1.5mm;
+    align-items: center;
+    text-align: left;
+  }
+  .friend-img-wrap { height: 33mm; margin-bottom: 0; grid-row: 1 / span 2; }
+  .friend-img-wrap img { width: 100%; height: 100%; object-fit: contain; }
+  .friend-name { align-self: end; text-align: center; margin-bottom: 0.8mm; }
+  .friend-desc { align-self: start; text-align: center; font-size: 7.1pt; }
+  .mini-card { padding: 1.6mm 2.4mm 2mm 2.4mm; }
+  .seal-photo {
+    margin-top: 1.6mm;
+    flex: 1;
+    display: grid;
+    grid-template-rows: 1fr auto;
+    min-height: 0;
+  }
+  .seal-photo img {
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    max-height: none;
+    flex: none;
+    object-fit: cover;
+    object-position: center 48%;
+  }
+  .seal-photo .photo-cap { text-align: center; }
+  .mini-split {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+  .mini-split .seal-photo { margin-top: 1.4mm; flex: 1; display: grid; grid-template-columns: 46mm; grid-template-rows: auto auto; justify-content: center; align-content: center; min-height: 0; }
+  .mini-split .seal-photo img { object-position: center center; width: 46mm; height: auto; aspect-ratio: 597 / 394; flex: none; }
+  .mini-split .mini-news-body { align-self: center; }
+
+  /* play zone */
+  .play-section { margin-top: 0; grid-template-columns: 116mm 1fr; align-items: stretch; }
+  .play-body { padding: 1.6mm 2.2mm; justify-content: center; }
+  .hidden-wrap { grid-template-columns: auto 1fr; gap: 2.4mm; align-items: stretch; }
+  .hidden-img-box {
+    height: auto;
+    aspect-ratio: 1152 / 864;
+    width: 56mm;
+    background: #FFFFFF;
+  }
+  .hidden-img-box img { width: 100%; height: 100%; object-fit: contain; display: block; }
+  .hidden-list { gap: 1.4mm; }
+  .hidden-list-box { padding: 0.2mm 0; justify-content: space-between; gap: 1.2mm; }
+  .hidden-list, .hidden-score { flex-shrink: 0; }
+  .hidden-list { gap: 1.1mm; }
+  .hidden-score { padding: 0.8mm 1.4mm; gap: 0.5mm; }
+  .maze-box {
+    height: auto;
+    width: 100%;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .maze-box svg { width: 100%; height: auto; display: block; max-height: none; }
+
+  /* quiz */
+  .quiz-section { margin-top: 0; }
+  .quiz-grid { padding: 1.6mm 2.8mm; gap: 1.5mm 3mm; }
+
+  /* learn */
+  .learn-section { margin-top: 0; }
+  .learn-body { padding: 1.3mm 2.3mm 1.4mm 2.3mm; }
+  .kr-line { height: 11mm; }
+  .kr-trace-text { font-size: 13.6pt; }
+  .en-line { height: 11mm; }
+  .en-line .l-top { top: 1.1mm; }
+  .en-line .l-mid { top: 4.5mm; }
+  .en-line .l-base { top: 7.9mm; }
+  .en-line .l-desc { top: 10.6mm; }
+  .en-trace-text { top: 2.9mm; font-size: 13.6pt; }
+  .footer { margin-top: 0; }
+
+  /* ===== v6 precise edits ===== */
+  :root { --body-size: 9pt; --gap: 12px; }
+  .page { padding: 4mm 8mm 3mm 8mm; justify-content: flex-start; gap: var(--gap); }
+  .mast-title { font-size: 30pt; }
+
+  /* weather: no colored box */
+  .weather-strip { margin-top: 0; background: transparent; border: none; border-bottom: 0.6pt solid #9CA3AF; border-radius: 0; padding: 0.6mm 0.5mm 1.2mm 0.5mm; font-size: var(--body-size); }
+  .w-badge { background: transparent; color: #111111; padding: 0; font-size: var(--body-size); font-weight: 900; }
+  .w-tip { background: transparent; color: #0F766E; padding: 0; font-size: var(--body-size); }
+
+  /* top 3 info columns: no border/background, thin vertical rules */
+  .today-strip { margin-top: 0; grid-template-columns: 1fr 1fr 1fr; gap: 0; border-bottom: 0.6pt solid #9CA3AF; padding: 0.4mm 0 1.4mm 0; }
+  .today-card, .today-card.teal, .today-card.cream { border: none; background: transparent; border-radius: 0; padding: 0.4mm 12px; }
+  .today-strip .today-card:first-child { padding-left: 1mm; }
+  .today-strip .today-card:last-child { padding-right: 1mm; }
+  .today-card + .today-card { border-left: 1px solid #d4d4d4; }
+  .today-label { font-size: var(--body-size); margin-bottom: 0.4mm; }
+  .today-card p { font-size: var(--body-size); line-height: 1.36; }
+
+  /* 2:1 rows */
+  .top-section { margin-top: 0; grid-template-columns: 2fr 1fr; column-gap: var(--gap); row-gap: var(--gap); align-items: stretch; }
+  .play-section { margin-top: 0; grid-template-columns: 2fr 1fr; column-gap: var(--gap); row-gap: var(--gap); align-items: stretch; }
+  .sidebar { gap: var(--gap); row-gap: var(--gap); }
+
+  /* main story: no card box */
+  .main-story { background: transparent; border: none; border-radius: 0; padding: 0; }
+  .kicker { background: transparent; color: #C25E0A; padding: 0; font-size: var(--body-size); border-bottom: 1.4pt solid #C25E0A; border-radius: 0; }
+  .kicker-tag { background: transparent; color: #0F766E; border: none; padding: 0; font-size: 8pt; }
+  .headline { font-size: 14pt; margin-bottom: 0.6mm; }
+  .subhead { font-size: var(--body-size); border-bottom: none; padding-bottom: 0; margin-bottom: 1.6mm; }
+
+  /* hero moon photo */
+  .moon-photo { float: none; width: 100%; margin: 0 0 1.8mm 0; padding: 0; align-self: stretch; background: #000000; position: relative; }
+  .moon-photo img { width: 100%; height: 44mm; object-fit: cover; object-position: center center; border: none; border-radius: 0; display: block; }
+  .moon-photo .photo-cap { position: absolute; right: 2.5mm; bottom: 1.2mm; margin: 0; color: #E5E7EB; font-size: 6.6pt; }
+
+  .article-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 var(--gap); font-size: var(--body-size); line-height: 1.42; margin-bottom: 2mm; flex: 1; }
+  .article-cols::before { display: none; content: none; }
+  .article-cols { column-rule: none; }
+  .article-cols p { margin-bottom: 1.2mm; }
+
+  .sub-boxes { gap: var(--gap); margin-top: 0; }
+  .sub-box, .sub-box.teal-accent { background: transparent; border: none; border-top: 1pt solid #374151; border-radius: 0; padding: 1mm 0 0 0; }
+  .sub-box-title { font-size: var(--body-size); }
+  .sub-box p, .sub-box li { font-size: var(--body-size); line-height: 1.38; }
+
+  /* sidebar: no colored boxes */
+  .pokedex-card { border: none; border-top: 1.6pt solid #111111; border-radius: 0; background: transparent; overflow: visible; }
+  .pokedex-head { background: none; color: #111111; padding: 1mm 0 0.8mm 0; border-bottom: 0.6pt solid #9CA3AF; }
+  .pokedex-title { color: #111111; font-size: 9.5pt; }
+  .p-no, .p-type { background: transparent; color: #374151; padding: 0; font-size: 7.6pt; border-radius: 0; }
+  .pokedex-body { background: transparent; padding: 1.2mm 0 0 0; }
+  .friend-desc { font-size: var(--body-size); line-height: 1.36; }
+  .mini-card { border: none; border-top: 1.6pt solid #111111; border-radius: 0; background: transparent; padding: 0; }
+  .mini-head { margin: 1mm 0 0.8mm 0; padding-bottom: 0.8mm; border-bottom: 0.6pt solid #9CA3AF; }
+  .mini-label { color: #111111; font-size: 9.5pt; }
+  .mini-tag { background: transparent; border: none; color: #374151; padding: 0; font-size: 7.6pt; }
+  .mini-news-title { font-size: 10pt; }
+  .mini-news-body { font-size: var(--body-size); line-height: 1.38; }
+  .mini-split .seal-photo { margin: 1.4mm 0 0 0; display: block; width: 100%; }
+  .mini-split .seal-photo img { width: 100%; display: block; height: auto; aspect-ratio: 1920 / 1376; object-fit: cover; object-position: center center; border: 0.6pt solid #9CA3AF; border-radius: 0; }
+  .mini-split .seal-photo .photo-cap { font-size: 6.6pt; }
+
+  /* play corners keep warm colored boxes */
+  .play-card .play-body { background: #FFF7EA; }
+  .play-card:not(.orange-frame) .play-body { background: #F0FDFA; }
+
+  /* quiz: no colored box */
+  .quiz-section { margin-top: 0; border: none; border-top: 1.6pt solid #111111; border-bottom: 0.6pt solid #9CA3AF; border-radius: 0; background: transparent; overflow: visible; }
+  .quiz-head { background: transparent; color: #111111; padding: 1mm 0 0.8mm 0; border-bottom: 0.6pt solid #9CA3AF; }
+  .quiz-title { color: #111111; font-size: 9.5pt; }
+  .quiz-sub { color: #374151; font-size: 8pt; }
+  .quiz-ans { color: #374151; font-size: 7.6pt; }
+  .quiz-grid { padding: 1.4mm 0; gap: var(--gap); grid-template-columns: 1fr 1fr; }
+  .q-item { background: transparent; border: none; border-radius: 0; padding: 0; }
+  .q-badge.poke, .q-badge.sci { background: transparent; padding: 0; font-size: 8pt; }
+  .q-badge.poke { color: #C25E0A; }
+  .q-badge.sci { color: #0F766E; }
+  .q-text { font-size: var(--body-size); }
+  .q-opts { font-size: var(--body-size); }
+
+  /* learn: no colored boxes */
+  .learn-section { margin-top: 0; grid-template-columns: 1.08fr 1fr 1fr; gap: var(--gap); }
+  .learn-card, .learn-card.teal-card { border: none; border-top: 1.6pt solid #111111; border-radius: 0; background: transparent; overflow: visible; }
+  .learn-head, .learn-card.teal-card .learn-head { background: transparent; border-bottom: 0.6pt solid #9CA3AF; padding: 1mm 0 0.8mm 0; }
+  .learn-pill { background: transparent; color: #374151; padding: 0; font-size: 7.6pt; }
+  .learn-body { padding: 1.2mm 0 0 0; }
+  .proverb-box { background: transparent; border: none; border-radius: 0; padding: 0; }
+  .proverb-desc, .vocab-item { font-size: var(--body-size); line-height: 1.36; }
+  .trace-note { font-size: var(--body-size); }
+  .footer { margin-top: 0; border-top-color: #111111; }
+  .footer-page { background: transparent; color: #111111; padding: 0; }
+
+  /* v6 compact pass */
+  :root { --body-size: 8.6pt; }
+  .page { padding: 3.5mm 8mm 2.5mm 8mm; }
+  .masthead { padding-top: 0.2mm; }
+  .mast-title { font-size: 27pt; }
+  .nyt-double-rule { margin-top: 0.2mm; }
+  .meta-bar { padding: 0.6mm 0.5mm 0.5mm 0.5mm; }
+  .today-card p { line-height: 1.3; }
+  .article-cols { line-height: 1.34; margin-bottom: 1.4mm; }
+  .article-cols p { margin-bottom: 0.9mm; }
+  .sub-box p, .sub-box li { line-height: 1.32; }
+  .moon-photo { margin-bottom: 1.4mm; }
+  .moon-photo img { height: 42.6mm; object-fit: contain; background: #000; }
+  .kicker-row { margin-bottom: 0.6mm; }
+  .friend-img-wrap { height: 27mm; }
+  .hidden-img-box { width: 50mm; }
+  .kr-line, .en-line { height: 9.6mm; }
+  .kr-trace-text, .en-trace-text { font-size: 12.4pt; }
+  .en-line .l-top { top: 1mm; }
+  .en-line .l-mid { top: 3.9mm; }
+  .en-line .l-base { top: 6.9mm; }
+  .en-line .l-desc { top: 9.2mm; }
+  .en-trace-text { top: 2.5mm; }
+  .footer { line-height: 1.3; }
+
+  /* v6: body + sub boxes side by side */
+  .body-row { display: grid; grid-template-columns: 1.5fr 1fr; column-gap: var(--gap); align-items: start; flex: 1; }
+  .body-row .article-cols { margin-bottom: 0; }
+  .body-row .sub-boxes { grid-template-columns: 1fr; gap: 2.2mm; align-content: start; }
+
+  /* v6: hero row = moon photo + sub boxes */
+  .hero-row { display: grid; grid-template-columns: auto 1fr; column-gap: var(--gap); align-items: stretch; margin-bottom: 1.6mm; }
+  .hero-row .moon-photo { width: auto; margin: 0; }
+  .hero-row .moon-photo img { width: 42.6mm; height: 42.6mm; object-fit: cover; background: #000; }
+  .hero-row .sub-boxes { grid-template-columns: 1fr; gap: 2mm; align-content: start; }
+  .body-row { display: block; }
+
+  /* v6 seal crop ratio */
+  .mini-split .seal-photo img { aspect-ratio: 1920 / 1075; }
+
+  /* v6 fit pass */
+  .friend-img-wrap { height: 24mm; }
+  .mini-split .seal-photo { margin-top: 1mm; }
+  .play-body { padding: 1.3mm 2mm; }
+  .hidden-img-box { width: 48mm; }
+  .kr-line, .en-line { height: 9.2mm; }
+  .kr-lines, .en-lines { gap: 1.8mm; }
+  .trace-note { margin-bottom: 0.8mm; }
+  .en-line .l-top { top: 0.9mm; }
+  .en-line .l-mid { top: 3.7mm; }
+  .en-line .l-base { top: 6.6mm; }
+  .en-line .l-desc { top: 8.8mm; }
+  .en-trace-text { top: 2.3mm; }
+  .quiz-grid { padding: 1.1mm 0; }
+  .footer { padding-top: 0.6mm; }
+
+  /* v6 fit pass 2 */
+  .page { padding: 3mm 8mm 2.2mm 8mm; }
+  .mast-title { font-size: 25pt; }
+  .hidden-img-box { width: 44mm; }
+  .hidden-list { gap: 0.8mm; }
+  .today-strip { padding: 0.2mm 0 1mm 0; }
+  .today-card p { line-height: 1.27; }
+  .article-cols { line-height: 1.3; }
+  .sub-box p, .sub-box li { line-height: 1.28; }
+  .quiz-head { padding-top: 0.7mm; padding-bottom: 0.6mm; }
+  .learn-head, .learn-card.teal-card .learn-head { padding-top: 0.7mm; padding-bottom: 0.6mm; }
+  .learn-body { padding-top: 0.9mm; }
+  .proverb-box { margin-bottom: 0.8mm; }
+
+  /* v6 fit pass 3: tracing lines side by side */
+  .kr-lines, .en-lines { display: grid; grid-template-columns: 1fr 1fr; column-gap: var(--gap); row-gap: 0; }
+  .kr-line, .en-line { height: 10mm; }
+  .kr-trace-text { font-size: 11.5pt; letter-spacing: 0.2px; padding: 0; }
+  .kr-line { padding-left: 1mm; }
+  .en-line { padding-left: 1mm; }
+  .en-trace-text { font-size: 12pt; left: 1.2mm; top: 2.6mm; }
+  .en-line .l-top { top: 1mm; }
+  .en-line .l-mid { top: 4.1mm; }
+  .en-line .l-base { top: 7.2mm; }
+  .en-line .l-desc { top: 9.6mm; }
+
+  /* v6 fit pass 4 */
+  .hidden-img-box { align-self: start; }
+  .hidden-list { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2mm 2mm; }
+  .hidden-list li { font-size: var(--body-size); white-space: nowrap; }
+  .hidden-list-box { justify-content: flex-start; gap: 2.5mm; }
+  .friend-img-wrap { height: 21mm; }
+  .seal-photo { position: relative; }
+  .mini-split .seal-photo .photo-cap { position: absolute; right: 1.5mm; bottom: 1mm; margin: 0; color: #FFFFFF; font-size: 6.2pt; text-shadow: 0 0 2px #000, 0 0 3px #000; }
+
+  /* v6 fit pass 5 */
+  .learn-section { grid-template-columns: 1.42fr 1fr 1fr; }
+  .footer { font-size: 6.2pt; line-height: 1.25; }
+
+  /* v6 fit pass 6: stacked tracing lines, tighter footer */
+  .kr-lines, .en-lines { display: flex; flex-direction: column; gap: 1.6mm; justify-content: center; }
+  .kr-line, .en-line { height: 9.4mm; padding-left: 2mm; }
+  .kr-trace-text { font-size: 12.4pt; letter-spacing: 0.6px; }
+  .en-trace-text { font-size: 12.4pt; left: 2mm; top: 2.4mm; }
+  .en-line .l-top { top: 0.9mm; }
+  .en-line .l-mid { top: 3.8mm; }
+  .en-line .l-base { top: 6.7mm; }
+  .en-line .l-desc { top: 9.0mm; }
+  .page { padding-bottom: 0.8mm; }
+  .footer { padding-top: 0.5mm; line-height: 1.22; }
+
+  /* v6 fit pass 7: tracing side by side, nowrap, smaller trace glyphs */
+  .kr-lines, .en-lines { display: grid; grid-template-columns: 1fr 1fr; column-gap: 2.5mm; row-gap: 0; align-content: center; }
+  .kr-line, .en-line { height: 10.5mm; padding-left: 1.2mm; }
+  .kr-trace-text { font-size: 10.6pt; letter-spacing: 0; white-space: nowrap; }
+  .en-trace-text { font-size: 11pt; left: 1.2mm; top: 2.7mm; white-space: nowrap; }
+  .en-line .l-top { top: 1mm; }
+  .en-line .l-mid { top: 4.3mm; }
+  .en-line .l-base { top: 7.6mm; }
+  .en-line .l-desc { top: 10.1mm; }
+  .footer { font-size: 5.9pt; }
+
+  /* v6 gap unification to 12px */
+  .hero-row .sub-boxes { gap: var(--gap); }
+  .hidden-wrap { gap: var(--gap); }
+
+  /* v6 seal caption below photo */
+  .mini-split .seal-photo .photo-cap { position: static; margin-top: 0.4mm; color: #475569; font-size: 6.2pt; text-shadow: none; text-align: center; }
+
+  /* v6 fit pass 8 */
+  .page { padding-top: 2.2mm; padding-bottom: 0.6mm; }
+  .mast-title { font-size: 23pt; }
+  .nyt-top-rule { margin-bottom: 0.2mm; }
+
+  /* v6 fit pass 9 */
+  .masthead { padding-top: 0; }
+  .mast-title { font-size: 21pt; line-height: 0.95; }
+  .ear { padding: 0.4mm 1.8mm; }
+  .meta-bar { padding: 0.4mm 0.5mm 0.4mm 0.5mm; }
+  .nyt-double-rule { height: 0.9mm; margin-top: 0.1mm; }
+
+  /* v6 fit pass 10 */
+  .footer { font-size: 5.5pt; }
+  .footer-page { font-size: 6pt; }
+
+  /* ===== English Edition v1 (GrapeSEED) ===== */
+  @font-face { font-family: 'Andika'; src: url('assets/fonts/Andika-Regular.ttf') format('truetype'); font-weight: 400; }
+  @font-face { font-family: 'Andika'; src: url('assets/fonts/Andika-Bold.ttf') format('truetype'); font-weight: 700; }
+  .article-cols p { text-indent: 0; }
+  .gs-chant { font-family: 'Andika', 'Noto Sans CJK KR', sans-serif; font-size: var(--body-size); line-height: 1.3; color: #1E293B; }
+  .gs-chant .gs-line { display: block; }
+  .gs-chant b { color: #C25E0A; }
+  .gs-patterns { margin-top: 0.9mm; font-size: var(--body-size); line-height: 1.3; }
+  .gs-patterns .pl { font-weight: 900; color: #0F766E; }
+  .gs-phono { margin-top: 0.9mm; padding-top: 0.8mm; border-top: 0.6pt solid #9CA3AF; font-size: var(--body-size); line-height: 1.3; }
+  .gs-phono .ph-title { font-weight: 900; color: #C25E0A; }
+  .gs-phono .ph { font-family: 'Andika', sans-serif; font-weight: 700; font-size: 11pt; color: #0F766E; padding: 0 0.6mm; }
+  .word-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4mm 2.5mm; }
+  .word-item { font-size: var(--body-size); line-height: 1.3; }
+  .word-item .en { font-family: 'Andika', sans-serif; font-weight: 700; font-size: 11pt; color: #C25E0A; display: block; }
+  .word-item .ko { color: #334155; }
+  .en-lines.stacked { display: flex; flex-direction: column; gap: 2.2mm; justify-content: center; }
+  .en-lines.stacked .en-line { height: 10.5mm; padding-left: 2mm; }
+  .en-lines.stacked .en-trace-text { font-family: 'Andika', 'Noto Sans CJK KR', sans-serif; font-size: 13pt; left: 2mm; top: 2.2mm; letter-spacing: 0.3px; }
+  .en-lines.stacked .l-top { top: 1mm; }
+  .en-lines.stacked .l-mid { top: 4.3mm; }
+  .en-lines.stacked .l-base { top: 7.6mm; }
+  .en-lines.stacked .l-desc { top: 10.1mm; }
+  .learn-section { grid-template-columns: 1.42fr 1fr 1.25fr; }
+
+  /* English v1 fit: quiz one line, compact phonogram line, footer visible */
+  .gs-phono .ph { font-size: 10pt; }
+  .gs-phono { white-space: nowrap; }
+  .q-text { line-height: 1.25; }
+  .footer-memo { white-space: nowrap; }
+
+  /* ===== English v2: Dragonite Easy Sudoku replaces the maze ===== */
+  .sudoku-body { align-items: center; justify-content: center; gap: 1mm; padding: 1mm 2mm; }
+  .play-card:not(.orange-frame) .play-body { overflow: hidden; }
+  .sudoku-rule { font-size: 7.8pt; font-weight: 800; color: #0F766E; text-align: center; line-height: 1.2; white-space: nowrap; }
+  .sudoku-box { display: flex; justify-content: center; align-items: center; }
+  table.sudoku { border-collapse: collapse; background: #FFFFFF; border: 2.2pt solid #0F766E; }
+  table.sudoku td {
+    width: 6.9mm; height: 6.9mm;
+    border: 0.7pt solid #5EEAD4;
+    text-align: center; vertical-align: middle;
+    font-family: 'Andika', 'Noto Sans CJK KR', sans-serif;
+    font-size: 12.5pt; font-weight: 700; color: #111111;
+    background: #FFFFFF; padding: 0;
+  }
+  table.sudoku td.bx-r { border-right: 2.2pt solid #0F766E; }
+  table.sudoku td.bx-b { border-bottom: 2.2pt solid #0F766E; }
+</style>
+</head>
+
+<body>
+<div class="page">
+
+  <!-- 1. MASTHEAD -->
+  <header class="masthead">
+    <div class="nyt-top-rule"></div>
+    <div class="masthead-banner">
+      <div class="mast-left">
+        <div class="ear">KIDS ENGLISH NEWS<br><span class="ear-small">EASY EDITION</span></div>
+      </div>
+      <div class="mast-title">Kim Paper</div>
+      <div class="mast-right">
+        <div class="ear"><span class="ear-small">VOL. 1 · NO. 1</span>ENGLISH EDITION</div>
+      </div>
+    </div>
+    <div class="nyt-double-rule"></div>
+    <div class="meta-bar">
+      <span>No. 1</span>
+      <span>Thursday, Dec 24, 2026</span>
+      <span>Reader: Kimpaper (김신문 · 金新聞)</span>
+    </div>
+  </header>
+
+  <!-- 2. WEATHER STRIP -->
+  <section class="weather-strip">
+    <div class="weather-left">
+      <span class="w-badge">Jongno, Seoul Weather:</span>
+      <span>Mostly Cloudy · Low <strong>-2°C</strong> / High <strong>5°C</strong> · Rain <strong>0%</strong> · Dust: <strong style="color:#DC2626;">Bad</strong></span>
+    </div>
+    <div class="w-tip">Tip: Wear a warm coat and a mask!</div>
+  </section>
+
+  <!-- 2-b. TODAY INFO STRIP -->
+  <section class="today-strip">
+    <div class="today-card">
+      <div class="today-label">🎄 Today’s Day</div>
+      <p>Today is <strong>Christmas Eve</strong> (크리스마스 이브 · 성탄전야 <span class="han">聖誕前夜</span>). Winter just began after Dongji (<span class="han">冬至</span>, Dec 22), and the days are getting a little longer.</p>
+    </div>
+    <div class="today-card teal">
+      <div class="today-label">🚀 This Day in History</div>
+      <p><strong>Dec 24, 1968</strong>: Apollo 8 astronauts flew around the Moon. They took the first photo of Earth rising over the Moon. We call it “Earthrise.”</p>
+    </div>
+    <div class="today-card cream">
+      <div class="today-label">🎂 Today’s Birthday Hero</div>
+      <p><strong>Yu Deuk-gong (유득공 · <span class="han">柳得恭</span>)</strong>, born Dec 24, 1748. He was a smart Joseon scholar. He wrote <em>Balhaego</em> and said Balhae is part of our history.</p>
+    </div>
+  </section>
+
+  <!-- 3. MAIN STORY + SIDEBAR -->
+  <section class="top-section">
+    <article class="main-story">
+      <div class="kicker-row">
+        <span class="kicker">TODAY’S TOP NEWS</span>
+        <span class="kicker-tag">Space · Sky</span>
+      </div>
+      <h1 class="headline">A Big, Bright Supermoon Tonight!</h1>
+      <div class="subhead">The biggest, brightest full moon in about 9 years! Look east around 5:19 PM!</div>
+
+      <div class="hero-row">
+        <figure class="moon-photo">
+          <img src="assets/photo-supermoon.jpg" alt="Real Supermoon photo">
+          <figcaption class="photo-cap">Real Supermoon photo (Sep 27, 2015)</figcaption>
+        </figure>
+      <div class="sub-boxes">
+        <div class="sub-box">
+          <div class="sub-box-title">💡 Why?</div>
+          <p>The Moon does not really grow! It goes around Earth on a path that is a little like an egg. We call it an <strong>oval</strong>. When the Moon comes close to Earth, it looks bigger and brighter.</p>
+        </div>
+        <div class="sub-box teal-accent">
+          <div class="sub-box-title">✅ Try These 3 Things!</div>
+          <ol>
+            <li>Look at the east sky at 5:20 PM.</li>
+            <li>Wear a warm coat and a mask.</li>
+            <li>Can’t see it? Look again on Christmas night!</li>
+          </ol>
+        </div>
+      </div>
+      </div>
+
+      <div class="article-cols">
+        <div class="article-col left-col">
+          <p>Tonight is Christmas Eve! A big, bright full moon will come up. It is called a <strong>Supermoon</strong>. It is the closest full moon to Earth in about 9 years, since January 2018.</p>
+          <p>The Moon is usually about 384,400 km away. Today at 5:29 PM, it comes as close as about 356,700 km. It can look up to 14% bigger and about 30% brighter!</p>
+        </div>
+        <div class="article-col right-col">
+          <p>In the Seoul area, the round Moon starts to rise in the east sky at about 5:19 PM. This December full moon is also called the <strong>Cold Moon</strong>, because it comes in winter.</p>
+          <p>There may be many clouds tonight. Look at the east sky when the sun goes down. If clouds hide the Supermoon, you can see the big, round moon again tomorrow, on Christmas night!</p>
+        </div>
+      </div>
+    </article>
+
+    <aside class="sidebar">
+      <div class="pokedex-card">
+        <div class="pokedex-head">
+          <span class="pokedex-title">🐉 Today’s Friend</span>
+          <div class="pokedex-badges">
+            <span class="p-no">NO. 149</span>
+            <span class="p-type">Dragon · Flying</span>
+          </div>
+        </div>
+        <div class="pokedex-body">
+          <div class="friend-img-wrap">
+            <img src="assets/dragonite-official-cropped.png" alt="Official Dragonite artwork">
+          </div>
+          <div class="friend-name">Dragonite (망나뇽)</div>
+          <p class="friend-desc">Dragonite can fly around Earth in 16 hours! It is kind and strong. Let’s fly with Kimpaper to see the Supermoon!</p>
+        </div>
+      </div>
+
+      <div class="mini-card">
+        <div class="mini-head">
+          <span class="mini-label">📰 Mini News</span>
+          <span class="mini-tag">Animals</span>
+        </div>
+        <div class="mini-news-title">Snowy Seal Star, David!</div>
+        <div class="mini-split">
+        <p class="mini-news-body">David is a 26-year-old grey seal in Poland. He loves to roll in the white snow! Snow covers his body, so he looks like a snowy rice cake. In the fall, he rolled in leaves, and more than 10 million people liked it!</p>
+        <div class="seal-photo">
+          <img src="assets/photo-seal-face-v6.jpg" alt="Real grey seal face photo">
+          <div class="photo-cap">Real grey seal photo (Photo: Wikimedia Commons)</div>
+        </div>
+        </div>
+      </div>
+    </aside>
+  </section>
+
+  <!-- 4. PLAY ZONE -->
+  <section class="play-section">
+    <div class="play-card orange-frame">
+      <div class="play-head">
+        <span class="play-title">🔍 Dragonite I Spy</span>
+        <span class="play-hint">Find 6 things &amp; circle them!</span>
+      </div>
+      <div class="play-body">
+        <div class="hidden-wrap">
+          <div class="hidden-img-box">
+            <img src="assets/hidden-dragonite-official-v5.jpg" alt="Dragonite Christmas Eve snowy I Spy picture">
+          </div>
+          <div class="hidden-list-box">
+            <ul class="hidden-list">
+              <li><span class="chk"></span> Poké Ball</li>
+              <li><span class="chk"></span> Gift Box</li>
+              <li><span class="chk"></span> Glowing Lantern</li>
+              <li><span class="chk"></span> Wooden Sled</li>
+              <li><span class="chk"></span> Stocking</li>
+              <li><span class="chk"></span> Snowman</li>
+            </ul>
+            <div class="hidden-score">
+              <div>Found: &nbsp;□ / 6</div>
+              <div style="display:flex;align-items:center;gap:1.2mm;"><span class="chk"></span> I found them all!</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="play-card">
+      <div class="play-head">
+        <span class="play-title">🧩 Dragonite Easy Sudoku</span>
+        <span class="play-hint">Easy 4×4</span>
+      </div>
+      <div class="play-body sudoku-body">
+        <div class="sudoku-rule">Put 1, 2, 3, 4 in every row, column, and box!</div>
+        <div class="sudoku-box">
+          <table class="sudoku">
+            <tr><td class="">4</td><td class="bx-r"></td><td class=""></td><td class="">2</td></tr>
+            <tr><td class="bx-b">1</td><td class="bx-r bx-b"></td><td class="bx-b"></td><td class="bx-b">3</td></tr>
+            <tr><td class="">3</td><td class="bx-r">4</td><td class="">2</td><td class=""></td></tr>
+            <tr><td class="">2</td><td class="bx-r"></td><td class="">3</td><td class="">4</td></tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. QUIZ CORNER -->
+  <section class="quiz-section">
+    <div class="quiz-head">
+      <div class="quiz-head-left">
+        <span class="quiz-title">🐉 Dragonite &amp; GrapeSEED Quiz</span>
+        <span class="quiz-sub">Circle the right answer!</span>
+      </div>
+      <span class="quiz-ans">Answers: Q1 ② Dragon · Flying · Q2 ① Dragonite · Q3 ② Supermoon · Q4 ① see</span>
+    </div>
+    <div class="quiz-grid">
+      <div class="q-item">
+        <div class="q-top">
+          <span class="q-badge poke">Pokémon Q1</span>
+          <span class="q-text">Dragonite can fly. What type is Dragonite?</span>
+        </div>
+        <div class="q-opts"><span>① Fire · Water</span><span>② Dragon · Flying</span><span>③ Grass · Electric</span></div>
+      </div>
+      <div class="q-item">
+        <div class="q-top">
+          <span class="q-badge poke">Pokémon Q2</span>
+          <span class="q-text">Dragonair grows up. What Pokémon does it become?</span>
+        </div>
+        <div class="q-opts"><span>① Dragonite</span><span>② Psyduck</span><span>③ Snorlax</span></div>
+      </div>
+      <div class="q-item">
+        <div class="q-top">
+          <span class="q-badge sci">Science Q3</span>
+          <span class="q-text">A close full moon looks big and bright. What is it?</span>
+        </div>
+        <div class="q-opts"><span>① Half Moon</span><span>② Supermoon</span><span>③ New Moon</span></div>
+      </div>
+      <div class="q-item">
+        <div class="q-top">
+          <span class="q-badge sci">GrapeSEED Q4</span>
+          <span class="q-text">What do you ___? I see a big moon!</span>
+        </div>
+        <div class="q-opts"><span>① see</span><span>② eat</span><span>③ run</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. BOTTOM LEARNING & GRAPESEED -->
+  <section class="learn-section">
+    <div class="learn-card">
+      <div class="learn-head">
+        <span class="learn-title">🍇 GrapeSEED Chant &amp; Say</span>
+        <span class="learn-pill">Unit 1 · What Do You See?</span>
+      </div>
+      <div class="learn-body">
+        <div class="gs-chant">
+          <span class="gs-line"><b>Look up, look up!</b></span>
+          <span class="gs-line"><b>What do you see?</b></span>
+          <span class="gs-line">I see a big, round moon</span>
+          <span class="gs-line">looking at me!</span>
+        </div>
+        <div class="gs-patterns"><span class="pl">Say it:</span> “It is big and bright!” · “Up in the sky!”</div>
+        <div class="gs-phono">
+          <span class="ph-title">🔤 Phonograms:</span>
+          <span class="ph">oo</span> moon, soon, cool &nbsp;·&nbsp; <span class="ph">sn</span> snow, snowman
+        </div>
+      </div>
+    </div>
+
+    <div class="learn-card teal-card">
+      <div class="learn-head">
+        <span class="learn-title">📚 Today’s Words</span>
+        <span class="learn-pill">English · 한글</span>
+      </div>
+      <div class="learn-body">
+        <div class="word-grid">
+          <div class="word-item"><span class="en">Supermoon</span><span class="ko">큰 보름달</span></div>
+          <div class="word-item"><span class="en">Bright</span><span class="ko">환한</span></div>
+          <div class="word-item"><span class="en">Fly</span><span class="ko">날다</span></div>
+          <div class="word-item"><span class="en">Snow</span><span class="ko">눈</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="learn-card">
+      <div class="learn-head">
+        <span class="learn-title">🔤 English Tracing</span>
+        <span class="learn-pill">4 lines</span>
+      </div>
+      <div class="learn-body">
+        <div class="trace-note">Trace the light grey words.</div>
+        <div class="en-lines stacked">
+          <div class="en-line">
+            <span class="l-top"></span><span class="l-mid"></span><span class="l-base"></span><span class="l-desc"></span>
+            <span class="en-trace-text">I see a big moon!</span>
+          </div>
+          <div class="en-line">
+            <span class="l-top"></span><span class="l-mid"></span><span class="l-base"></span><span class="l-desc"></span>
+            <span class="en-trace-text">Dragonite can fly!</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. FOOTER -->
+  <footer class="footer">
+    <div class="footer-memo">
+      <strong>Note for Mom &amp; Dad:</strong> Tonight, see the Supermoon together and say out loud: “What do you see?” “I see a big moon!”
+      &nbsp;|&nbsp; <strong>Sources:</strong> Dong-A Ilbo (2026.12.24), Insight (2026.12.22), AirKorea · KMA
+    </div>
+    <div class="footer-page">No. 1 · Page 1</div>
+  </footer>
+
+</div>
+</body>
+</html>

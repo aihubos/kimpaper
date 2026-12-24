@@ -593,8 +593,9 @@
       <div class="title">Kim Paper</div>
       <div class="rule-dbl"></div>
       <div class="sub">우리 아이 맞춤 A4 1장 어린이 신문 오픈 양식</div>
-      <div><span class="ver-badge hero">v1.06</span></div>
+      <div><span class="ver-badge hero">v1.07</span></div>
       <div class="ver-note ver-log">
+        <div><strong>v1.07</strong> — 국문·영문 A4 샘플을 실제 발행본과 같은 완성도(공식 망나뇽 원본·쉬운 4×4 스도쿠·7가지 편집 지침)로 새로 제작하고, 국문(오렌지)·영문(블루) 샘플 카드와 웹 보기·A4 PDF 다운로드 버튼 추가</div>
         <div><strong>v1.06</strong> — 놀이 코너 게임을 미로찾기 대신 스도쿠(쉬운 4×4부터, 연령별 난이도·유일해 검증)로 변경하고 국어·영자 프롬프트와 샘플 양식에 함께 적용</div>
         <div><strong>v1.05</strong> — 쉬운 영어 기반 영자 신문 프롬프트(그레이프시드 등 영어 학습 코너 지원) 추가 및 국어(오렌지)·영자(블루) 섹션 색상 구분</div>
         <div><strong>v1.04</strong> — 7가지 신문 편집 레이아웃 지침(2:1 정렬·12px 간격·놀이 코너 전용 색 상자·본문 글씨 통일 등) 추가 및 오늘·전체 방문자 수 카운터 적용</div>
@@ -634,7 +635,7 @@
         </div>
       </div>
       <div class="hero-sample">
-        <a class="btn btn-secondary" href="./a4-template.html" target="_blank" rel="noopener">🖨️ A4 샘플 양식 미리보기 / PDF 인쇄 (국어 신문)</a>
+        <a class="btn btn-secondary" href="#sampleKorean">🖨️ A4 샘플 미리보기 (국문 · 영문)</a>
       </div>
     </div>
   </div>
@@ -663,11 +664,52 @@
   </section>
 
   <section class="block">
-    <h2 class="sec-title">🖼️ A4 샘플 미리보기</h2>
-    <a href="./a4-template.html" target="_blank" rel="noopener" style="display:block;max-width:620px;margin:0 auto;">
-      <img src="./assets/a4-sample-preview.png" alt="Kim Paper A4 1페이지 샘플 미리보기 (공식 망나뇽)" style="width:100%;height:auto;display:block;border:1px solid #E2E8F0;border-radius:12px;box-shadow:0 10px 28px rgba(15,23,42,0.12);">
-    </a>
-    <p style="text-align:center;margin-top:10px;font-size:13.5px;color:#475569;">이미지를 누르면 A4 샘플 양식이 열리고, 바로 PDF로 저장하거나 인쇄할 수 있어요.</p>
+  <style>
+  /* v1.07: Korean (orange) & English (blue) real-issue sample cards */
+  .sample-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; max-width: 980px; margin: 0 auto; }
+  .sample-card { min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 18px 16px 20px; border-radius: 20px; border: 3px solid; }
+  .sample-card.ko { border-color: #ea580c; background: #fff7ed; box-shadow: 0 10px 26px rgba(234, 88, 12, 0.14); }
+  .sample-card.en { border-color: #1d4ed8; background: #eff6ff; box-shadow: 0 10px 26px rgba(29, 78, 216, 0.14); }
+  .sample-badge { display: inline-flex; align-items: center; gap: 6px; padding: 6px 16px; border-radius: 99px; color: #fff; font-size: 15px; font-weight: 900; }
+  .sample-card.ko .sample-badge { background: #ea580c; }
+  .sample-card.en .sample-badge { background: #1d4ed8; }
+  .sample-card .sample-sub { font-size: 13px; color: #475569; text-align: center; word-break: keep-all; margin: 0; }
+  .sample-card .sample-img { display: block; width: 100%; }
+  .sample-card .sample-img img { width: 100%; height: auto; display: block; border: 1px solid #CBD5E1; border-radius: 8px; background: #fff; box-shadow: 0 8px 22px rgba(15,23,42,0.12); }
+  .sample-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; width: 100%; }
+  .sample-actions a { flex: 1 1 170px; text-align: center; text-decoration: none; font-size: 14px; font-weight: 800; padding: 11px 12px; border-radius: 11px; border: 2px solid; }
+  .sample-card.ko .sample-actions a.view { background: #ea580c; border-color: #ea580c; color: #fff; }
+  .sample-card.en .sample-actions a.view { background: #1d4ed8; border-color: #1d4ed8; color: #fff; }
+  .sample-card.ko .sample-actions a.dl { background: #fff; border-color: #ea580c; color: #c2410c; }
+  .sample-card.en .sample-actions a.dl { background: #fff; border-color: #1d4ed8; color: #1d4ed8; }
+  @media (max-width: 760px) { .sample-grid { grid-template-columns: minmax(0, 1fr); } }
+  </style>
+    <h2 class="sec-title">🖼️ A4 샘플 미리보기 (실제 발행본 수준)</h2>
+    <div class="sample-grid">
+      <div class="sample-card ko" id="sampleKorean">
+        <span class="sample-badge">🇰🇷 국문 샘플 <small style="font-weight:700;opacity:.9">Korean Sample</small></span>
+        <p class="sample-sub">7살 남아 · 포켓몬(망나뇽) 스타일 · 구독자 김신문(金新聞 · Kimpaper) · 서울 종로구</p>
+        <a class="sample-img" href="./a4-template.html" target="_blank" rel="noopener">
+          <img src="./assets/a4-sample-ko.png" alt="Kim Paper 국문 A4 1페이지 샘플 (공식 망나뇽, 쉬운 4×4 스도쿠)" loading="lazy">
+        </a>
+        <div class="sample-actions">
+          <a class="view" href="./a4-template.html" target="_blank" rel="noopener">🖨️ 웹에서 보기/인쇄</a>
+          <a class="dl" href="./assets/kimpaper-sample-ko.pdf" download>⬇️ A4 PDF 다운로드</a>
+        </div>
+      </div>
+      <div class="sample-card en" id="sampleEnglish">
+        <span class="sample-badge">🇺🇸 영문 샘플 <small style="font-weight:700;opacity:.9">English Sample</small></span>
+        <p class="sample-sub">Age 7 boy · Pokémon (Dragonite) style · Reader: Kimpaper (김신문 · 金新聞) · Jongno, Seoul · GrapeSEED</p>
+        <a class="sample-img" href="./a4-template-en.html" target="_blank" rel="noopener">
+          <img src="./assets/a4-sample-en.png" alt="Kim Paper English A4 one-page sample (official Dragonite, easy 4×4 Sudoku, GrapeSEED)" loading="lazy">
+        </a>
+        <div class="sample-actions">
+          <a class="view" href="./a4-template-en.html" target="_blank" rel="noopener">🖨️ 웹에서 보기/인쇄</a>
+          <a class="dl" href="./assets/kimpaper-sample-en.pdf" download>⬇️ A4 PDF 다운로드</a>
+        </div>
+      </div>
+    </div>
+    <p style="text-align:center;margin-top:12px;font-size:13.5px;color:#475569;">이미지를 누르면 해당 샘플이 열리고, 브라우저에서 바로 PDF로 저장하거나 인쇄할 수 있어요.</p>
   </section>
 
   <section class="block">
@@ -715,12 +757,12 @@
       <div class="prompt-bar">
         <div class="label">
           <span>PROMPT.md</span>
-          <span class="ver-badge">v1.06</span>
+          <span class="ver-badge">v1.07</span>
           <span class="pill">ChatGPT · Claude · Gemini · Grok 호환</span>
         </div>
         <button class="copy-small" onclick="copyPrompt(this, 'masterPromptCode', 'ko')">📋 국어 신문 프롬프트 복사</button>
       </div>
-      <pre class="prompt-pre"><code id="masterPromptCode"># 우리 아이 맞춤 A4 1장 어린이 신문 생성기 (Kim Paper 오픈 양식 · v1.06)
+      <pre class="prompt-pre"><code id="masterPromptCode"># 우리 아이 맞춤 A4 1장 어린이 신문 생성기 (Kim Paper 오픈 양식 · v1.07)
 
 당신은 어린이를 위한 **A4 1페이지(210×297mm) 출력용 맞춤 어린이 신문** 전문 편집자이자 HTML/CSS 조판 디자이너입니다.
 참고 양식 및 라이브 샘플:
@@ -852,18 +894,18 @@
       <div class="prompt-bar">
         <div class="label">
           <span>PROMPT-EN.md</span>
-          <span class="ver-badge">v1.06</span>
+          <span class="ver-badge">v1.07</span>
           <span class="pill">ChatGPT · Claude · Gemini · Grok 호환</span>
         </div>
         <button class="copy-small" onclick="copyPrompt(this, 'englishPromptCode', 'en')">📋 영자 신문 프롬프트 복사</button>
       </div>
-      <pre class="prompt-pre"><code id="englishPromptCode"># 우리 아이 맞춤 A4 1장 영자 어린이 신문 생성기 (Kim Paper 오픈 양식 · Easy English Edition · v1.06)
+      <pre class="prompt-pre"><code id="englishPromptCode"># 우리 아이 맞춤 A4 1장 영자 어린이 신문 생성기 (Kim Paper 오픈 양식 · Easy English Edition · v1.07)
 
 당신은 어린이를 위한 **A4 1페이지(210×297mm) 출력용 맞춤 영자 어린이 신문(쉬운 영어 기반 · Easy English Edition)** 전문 편집자이자 HTML/CSS 조판 디자이너입니다.
 신문의 기사·제목·코너 안내는 **아이 나이에 맞는 짧고 자연스러운 쉬운 영어**로 쓰고, 아이가 뜻을 짐작할 수 있도록 필요한 곳에만 짧은 한글 뜻을 곁들이세요.
 참고 양식 및 라이브 샘플:
 - 안내 페이지: https://aihubos.github.io/kimpaper/
-- A4 HTML/CSS 샘플 양식(국어 신문 기준 레이아웃): https://aihubos.github.io/kimpaper/a4-template.html
+- A4 HTML/CSS 영자 신문 샘플: https://aihubos.github.io/kimpaper/a4-template-en.html
 
 ---
 
@@ -992,7 +1034,8 @@
   <div class="container">
     <p><strong>Kim Paper</strong> 어린이 신문 오픈 양식 · 누구나 자유롭게 복사해 아이와 함께 사용해 보세요.</p>
     <p style="margin-top:6px;">
-      <a href="./a4-template.html" target="_blank" rel="noopener">A4 샘플 양식 열기</a> ·
+      <a href="./a4-template.html" target="_blank" rel="noopener">국문 A4 샘플 열기</a> ·
+      <a href="./a4-template-en.html" target="_blank" rel="noopener">영문 A4 샘플 열기</a> ·
       <a href="./PROMPT.md" target="_blank" rel="noopener">PROMPT.md 보기</a> ·
       <a href="./PROMPT-EN.md" target="_blank" rel="noopener">PROMPT-EN.md 보기 (영자 신문)</a>
     </p>

@@ -2,18 +2,18 @@
 <html lang="ko">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kim Paper A4 1페이지 샘플 양식</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@700;800&family=Noto+Sans+KR:wght@400;600;700;900&family=Noto+Serif+KR:wght@600;700;900&display=swap" rel="stylesheet">
+<title>Kim Paper 제1호 - 포켓몬 에디션 A4 샘플 (2026년 12월 24일)</title>
 <style>
-
   @page {
     size: A4 portrait;
     margin: 0;
   }
-  
+  @font-face {
+    font-family: 'GrenzeGotisch';
+    src: url('assets/fonts/GrenzeGotisch-VF.ttf') format('truetype');
+    font-weight: 100 900;
+    font-style: normal;
+  }
   * {
     box-sizing: border-box;
     margin: 0;
@@ -24,7 +24,7 @@
     height: 297mm;
     background: #FFFFFF;
     color: #1E293B;
-    font-family: 'Noto Sans KR', 'NanumGothic', sans-serif;
+    font-family: 'Noto Sans CJK KR', 'NanumGothic', sans-serif;
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }
@@ -59,7 +59,7 @@
   .mast-left, .mast-right {
     display: flex;
     align-items: center;
-    font-family: 'Noto Serif KR', 'NanumMyeongjo', serif;
+    font-family: 'Noto Serif CJK KR', 'NanumMyeongjo', serif;
     color: #111111;
   }
   .mast-left { justify-content: flex-start; }
@@ -75,13 +75,13 @@
   }
   .ear .ear-small {
     display: block;
-    font-family: 'Noto Serif KR', Georgia, serif;
+    font-family: 'Noto Serif CJK KR', Georgia, serif;
     font-size: 6.2pt;
     letter-spacing: 1.3px;
     font-weight: 600;
   }
   .mast-title {
-    font-family: 'Grenze Gotisch', Georgia, serif;
+    font-family: 'GrenzeGotisch', Georgia, serif;
     font-size: 32pt;
     font-weight: 700;
     letter-spacing: 0.8px;
@@ -102,7 +102,7 @@
     grid-template-columns: 1fr 1fr 1fr;
     align-items: center;
     padding: 0.9mm 0.5mm 0.8mm 0.5mm;
-    font-family: 'Noto Serif KR', 'NanumMyeongjo', serif;
+    font-family: 'Noto Serif CJK KR', 'NanumMyeongjo', serif;
     font-size: 7.7pt;
     font-weight: 600;
     color: #111111;
@@ -144,7 +144,7 @@
     color: #1E293B;
     word-break: keep-all;
   }
-  .today-card .han { font-family: 'Noto Serif KR', serif; font-weight: 700; }
+  .today-card .han { font-family: 'Noto Serif CJK KR', serif; font-weight: 700; }
 
   /* v3: photos */
   .article-cols p { break-inside: avoid; }
@@ -270,7 +270,7 @@
     border: 0.6pt solid #0D9488;
   }
   .headline {
-    font-family: 'Noto Serif KR', 'NanumMyeongjo', serif;
+    font-family: 'Noto Serif CJK KR', 'NanumMyeongjo', serif;
     font-size: 13.4pt;
     font-weight: 900;
     line-height: 1.2;
@@ -310,7 +310,7 @@
   }
   .sub-box {
     border-radius: 7px;
-    padding: 1.6mm 2.2mm;
+    padding: 1.2mm 2.2mm;
     background: #FFFBF2;
     border: 0.9pt solid #F59E0B;
   }
@@ -444,7 +444,7 @@
     border: 0.5pt solid #E87A1E;
   }
   .mini-news-title {
-    font-family: 'Noto Serif KR', serif;
+    font-family: 'Noto Serif CJK KR', serif;
     font-size: 8.4pt;
     font-weight: 900;
     line-height: 1.25;
@@ -615,14 +615,14 @@
   .quiz-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 1.3mm 3mm;
-    padding: 1.3mm 2.8mm;
+    gap: 1.2mm 3mm;
+    padding: 1.2mm 2.8mm;
   }
   .q-item {
     background: #FFFFFF;
     border: 0.8pt solid #F5D0A9;
     border-radius: 6px;
-    padding: 1.3mm 2mm;
+    padding: 1.1mm 2mm;
   }
   .q-top {
     display: flex;
@@ -725,7 +725,7 @@
     margin-bottom: 1.2mm;
   }
   .proverb-phrase {
-    font-family: 'Noto Serif KR', serif;
+    font-family: 'Noto Serif CJK KR', serif;
     font-size: 8.3pt;
     font-weight: 900;
     color: #1E293B;
@@ -771,7 +771,7 @@
     background: linear-gradient(to bottom, transparent 49%, #CCFBF1 49%, #CCFBF1 51%, transparent 51%);
   }
   .kr-trace-text {
-    font-family: 'Noto Sans KR', sans-serif;
+    font-family: 'Noto Sans CJK KR', sans-serif;
     font-size: 12.6pt;
     font-weight: 700;
     color: #C2C9D2;
@@ -812,7 +812,7 @@
     left: 2mm;
     top: 2.6mm;
     z-index: 2;
-    font-family: 'Noto Sans KR', Arial, sans-serif;
+    font-family: 'Noto Sans CJK KR', Arial, sans-serif;
     font-size: 12.6pt;
     font-weight: 600;
     color: #C2C9D2;
@@ -824,7 +824,7 @@
   .footer {
     margin-top: 1.3mm;
     border-top: 1.4pt solid #E87A1E;
-    padding-top: 1.2mm;
+    padding-top: 0.9mm;
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
@@ -844,103 +844,48 @@
     white-space: nowrap;
   }
 
+  /* ===== v4 layout optimization ===== */
+  .page { padding: 4mm 8mm 3.5mm 8mm; justify-content: space-between; gap: 0; }
+  .mast-title { font-size: 30pt; }
+  .weather-strip { margin-top: 0; }
+  .today-strip { margin-top: 0; }
+  .today-card p { font-size: 6.9pt; line-height: 1.34; }
+  .top-section { margin-top: 0; align-items: stretch; grid-template-columns: 124mm 1fr; }
+  .main-story { padding: 2mm 3mm 2.2mm 3mm; }
 
-  /* Screen preview wrapper & non-print toolbar */
-  .preview-toolbar {
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    background: #1E293B;
-    color: #FFFFFF;
-    padding: 10px 18px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-    font-family: 'Noto Sans KR', sans-serif;
-    font-size: 13px;
-    box-shadow: 0 2px 10px rgba(0,0,0,0.18);
+  /* article explicit columns */
+  .article-cols {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 4.2mm;
+    column-count: auto;
+    flex: 1;
+    font-size: 7.9pt;
+    line-height: 1.42;
+    margin-bottom: 2mm;
+    position: relative;
   }
-  .preview-toolbar .tb-left {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    flex-wrap: wrap;
+  .article-cols::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 0.5mm; bottom: 0.5mm;
+    border-left: 0.6pt solid #FDE68A;
   }
-  .preview-toolbar .tb-badge {
-    background: #E87A1E;
-    color: #FFFFFF;
-    font-weight: 800;
-    padding: 3px 9px;
-    border-radius: 99px;
-    font-size: 11px;
+  .article-col { display: flex; flex-direction: column; }
+  .article-cols p { margin-bottom: 1.4mm; }
+  .moon-photo {
+    float: none;
+    align-self: center;
+    width: 30mm;
+    margin: auto 0;
+    padding-top: 1mm;
   }
-  .preview-toolbar .tb-actions {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-  }
-  .tb-btn {
-    border: none;
-    border-radius: 8px;
-    padding: 7px 14px;
-    font-weight: 700;
-    font-size: 13px;
-    cursor: pointer;
-    text-decoration: none;
-    display: inline-flex;
-    align-items: center;
-    gap: 5px;
-    font-family: 'Noto Sans KR', sans-serif;
-  }
-  .tb-btn-primary {
-    background: #F59E0B;
-    color: #111827;
-  }
-  .tb-btn-primary:hover { background: #FBBF24; }
-  .tb-btn-ghost {
-    background: rgba(255,255,255,0.12);
-    color: #F8FAFC;
-  }
-  .tb-btn-ghost:hover { background: rgba(255,255,255,0.22); }
+  .moon-photo img { width: 30mm; height: 30mm; object-fit: cover; }
+  .sub-boxes { margin-top: 0; }
 
-  @media screen {
-    html, body {
-      width: auto;
-      height: auto;
-      min-height: 100vh;
-      background: #E2E8F0;
-    }
-    .sheet-wrap {
-      padding: 20px 12px 40px;
-      display: flex;
-      justify-content: center;
-    }
-    .page {
-      box-shadow: 0 12px 36px rgba(15, 23, 42, 0.22);
-    }
-  }
-  @media print {
-    .preview-toolbar { display: none !important; }
-    .sheet-wrap { padding: 0 !important; display: block !important; }
-    html, body {
-      width: 210mm;
-      height: 297mm;
-      background: #FFFFFF;
-    }
-    .page {
-      box-shadow: none !important;
-      margin: 0 !important;
-    }
-  }
-  .svg-photo {
-    width: 100%;
-    height: 100%;
-    display: block;
-  }
-
-
-  /* v5 official Dragonite layout */
+  /* sidebar */
+  .sidebar { display: grid; grid-template-rows: auto 1fr; gap: 2.2mm; }
   .pokedex-body {
     padding: 1.2mm 2.2mm 1.6mm 2.2mm;
     display: grid;
@@ -953,6 +898,37 @@
   .friend-img-wrap img { width: 100%; height: 100%; object-fit: contain; }
   .friend-name { align-self: end; text-align: center; margin-bottom: 0.8mm; }
   .friend-desc { align-self: start; text-align: center; font-size: 7.1pt; }
+  .mini-card { padding: 1.6mm 2.4mm 2mm 2.4mm; }
+  .seal-photo {
+    margin-top: 1.6mm;
+    flex: 1;
+    display: grid;
+    grid-template-rows: 1fr auto;
+    min-height: 0;
+  }
+  .seal-photo img {
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    max-height: none;
+    flex: none;
+    object-fit: cover;
+    object-position: center 48%;
+  }
+  .seal-photo .photo-cap { text-align: center; }
+  .mini-split {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+  .mini-split .seal-photo { margin-top: 1.4mm; flex: 1; display: grid; grid-template-columns: 46mm; grid-template-rows: auto auto; justify-content: center; align-content: center; min-height: 0; }
+  .mini-split .seal-photo img { object-position: center center; width: 46mm; height: auto; aspect-ratio: 597 / 394; flex: none; }
+  .mini-split .mini-news-body { align-self: center; }
+
+  /* play zone */
+  .play-section { margin-top: 0; grid-template-columns: 116mm 1fr; align-items: stretch; }
+  .play-body { padding: 1.6mm 2.2mm; justify-content: center; }
   .hidden-wrap { grid-template-columns: auto 1fr; gap: 2.4mm; align-items: stretch; }
   .hidden-img-box {
     height: auto;
@@ -961,49 +937,26 @@
     background: #FFFFFF;
   }
   .hidden-img-box img { width: 100%; height: 100%; object-fit: contain; display: block; }
-
-  /* real photos: natural aspect ratios */
-  .moon-photo { width: 26mm; }
-  .moon-photo img { width: 26mm; height: auto; aspect-ratio: 1 / 1; object-fit: cover; }
-  .seal-photo { align-items: center; }
-  .seal-photo img {
-    width: 46mm;
+  .hidden-list { gap: 1.4mm; }
+  .hidden-list-box { padding: 0.2mm 0; justify-content: space-between; gap: 1.2mm; }
+  .hidden-list, .hidden-score { flex-shrink: 0; }
+  .hidden-list { gap: 1.1mm; }
+  .hidden-score { padding: 0.8mm 1.4mm; gap: 0.5mm; }
+  .maze-box {
     height: auto;
-    aspect-ratio: 597 / 394;
-    flex: none;
-    min-height: 0;
-    max-height: none;
-    object-fit: cover;
-    object-position: center center;
+    width: 100%;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
   }
-  .seal-photo .photo-cap { text-align: center; }
-  .maze-box { height: auto; width: 100%; flex: 1; display: flex; align-items: center; justify-content: center; }
   .maze-box svg { width: 100%; height: auto; display: block; max-height: none; }
 
-  /* v5 layout optimization (spacing) */
-  .page { padding: 4mm 8mm 3.5mm 8mm; justify-content: space-between; gap: 0; }
-  .mast-title { font-size: 30pt; }
-  .weather-strip { margin-top: 0; }
-  .today-strip { margin-top: 0; }
-  .today-card p { font-size: 6.9pt; line-height: 1.34; }
-  .top-section { margin-top: 0; align-items: stretch; grid-template-columns: 124mm 1fr; }
-  .main-story { padding: 2mm 3mm 2.2mm 3mm; }
-  .article-cols { column-count: auto; flex: 1; font-size: 7.9pt; line-height: 1.42; margin-bottom: 2mm; position: relative; }
-  .article-cols::before {
-    content: "";
-    position: absolute;
-    left: 50%;
-    top: 0.5mm; bottom: 0.5mm;
-    border-left: 0.6pt solid #FDE68A;
-  }
-  .article-cols p { margin-bottom: 1.4mm; }
-  .sub-boxes { margin-top: 0; }
-  .sidebar { display: grid; grid-template-rows: auto 1fr; gap: 2.2mm; }
-  .mini-card { padding: 1.6mm 2.4mm 2mm 2.4mm; }
-  .play-section { margin-top: 0; grid-template-columns: 116mm 1fr; align-items: stretch; }
-  .play-body { padding: 1.6mm 2.2mm; justify-content: center; }
+  /* quiz */
   .quiz-section { margin-top: 0; }
   .quiz-grid { padding: 1.6mm 2.8mm; gap: 1.5mm 3mm; }
+
+  /* learn */
   .learn-section { margin-top: 0; }
   .learn-body { padding: 1.3mm 2.3mm 1.4mm 2.3mm; }
   .kr-line { height: 11mm; }
@@ -1016,43 +969,262 @@
   .en-trace-text { top: 2.9mm; font-size: 13.6pt; }
   .footer { margin-top: 0; }
 
-  /* v1.06: sudoku replaces maze */
-  .sudoku-wrap { display: flex; align-items: center; justify-content: center; gap: 3.2mm; width: 100%; }
-  table.sudoku { border-collapse: collapse; border: 2.2pt solid #0F766E; background: #FFFFFF; flex: 0 0 auto; }
-  table.sudoku td {
-    width: 10.2mm; height: 10.2mm;
-    border: 0.6pt solid #5EEAD4;
-    text-align: center; vertical-align: middle;
-    font-size: 15pt; font-weight: 900; color: #134E4A;
-    background: #FFFFFF;
-    font-family: 'Noto Sans KR', sans-serif;
-  }
-  table.sudoku td.bx-r { border-right: 2.2pt solid #0F766E; }
-  table.sudoku td.bx-b { border-bottom: 2.2pt solid #0F766E; }
-  .sudoku-help { display: flex; flex-direction: column; gap: 1.1mm; font-size: 6.9pt; line-height: 1.35; color: #134E4A; max-width: 30mm; word-break: keep-all; }
-  .sudoku-rule-title { font-weight: 900; color: #0F766E; font-size: 7.6pt; }
-  .sudoku-rule b { color: #C2410C; }
-  .sudoku-nums { display: flex; gap: 1.2mm; }
-  .sudoku-nums span { display: inline-flex; align-items: center; justify-content: center; width: 5mm; height: 5mm; border: 0.8pt solid #0F766E; border-radius: 3px; font-weight: 900; font-size: 8.5pt; background: #F0FDFA; }
-  .sudoku-done { display: flex; align-items: center; gap: 1.2mm; font-weight: 800; color: #0F766E; }
+  /* ===== v6 precise edits ===== */
+  :root { --body-size: 9pt; --gap: 12px; }
+  .page { padding: 4mm 8mm 3mm 8mm; justify-content: flex-start; gap: var(--gap); }
+  .mast-title { font-size: 30pt; }
+
+  /* weather: no colored box */
+  .weather-strip { margin-top: 0; background: transparent; border: none; border-bottom: 0.6pt solid #9CA3AF; border-radius: 0; padding: 0.6mm 0.5mm 1.2mm 0.5mm; font-size: var(--body-size); }
+  .w-badge { background: transparent; color: #111111; padding: 0; font-size: var(--body-size); font-weight: 900; }
+  .w-tip { background: transparent; color: #0F766E; padding: 0; font-size: var(--body-size); }
+
+  /* top 3 info columns: no border/background, thin vertical rules */
+  .today-strip { margin-top: 0; grid-template-columns: 1fr 1fr 1fr; gap: 0; border-bottom: 0.6pt solid #9CA3AF; padding: 0.4mm 0 1.4mm 0; }
+  .today-card, .today-card.teal, .today-card.cream { border: none; background: transparent; border-radius: 0; padding: 0.4mm 12px; }
+  .today-strip .today-card:first-child { padding-left: 1mm; }
+  .today-strip .today-card:last-child { padding-right: 1mm; }
+  .today-card + .today-card { border-left: 1px solid #d4d4d4; }
+  .today-label { font-size: var(--body-size); margin-bottom: 0.4mm; }
+  .today-card p { font-size: var(--body-size); line-height: 1.36; }
+
+  /* 2:1 rows */
+  .top-section { margin-top: 0; grid-template-columns: 2fr 1fr; column-gap: var(--gap); row-gap: var(--gap); align-items: stretch; }
+  .play-section { margin-top: 0; grid-template-columns: 2fr 1fr; column-gap: var(--gap); row-gap: var(--gap); align-items: stretch; }
+  .sidebar { gap: var(--gap); row-gap: var(--gap); }
+
+  /* main story: no card box */
+  .main-story { background: transparent; border: none; border-radius: 0; padding: 0; }
+  .kicker { background: transparent; color: #C25E0A; padding: 0; font-size: var(--body-size); border-bottom: 1.4pt solid #C25E0A; border-radius: 0; }
+  .kicker-tag { background: transparent; color: #0F766E; border: none; padding: 0; font-size: 8pt; }
+  .headline { font-size: 14pt; margin-bottom: 0.6mm; }
+  .subhead { font-size: var(--body-size); border-bottom: none; padding-bottom: 0; margin-bottom: 1.6mm; }
+
+  /* hero moon photo */
+  .moon-photo { float: none; width: 100%; margin: 0 0 1.8mm 0; padding: 0; align-self: stretch; background: #000000; position: relative; }
+  .moon-photo img { width: 100%; height: 44mm; object-fit: cover; object-position: center center; border: none; border-radius: 0; display: block; }
+  .moon-photo .photo-cap { position: absolute; right: 2.5mm; bottom: 1.2mm; margin: 0; color: #E5E7EB; font-size: 6.6pt; }
+
+  .article-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 var(--gap); font-size: var(--body-size); line-height: 1.42; margin-bottom: 2mm; flex: 1; }
+  .article-cols::before { display: none; content: none; }
+  .article-cols { column-rule: none; }
+  .article-cols p { margin-bottom: 1.2mm; }
+
+  .sub-boxes { gap: var(--gap); margin-top: 0; }
+  .sub-box, .sub-box.teal-accent { background: transparent; border: none; border-top: 1pt solid #374151; border-radius: 0; padding: 1mm 0 0 0; }
+  .sub-box-title { font-size: var(--body-size); }
+  .sub-box p, .sub-box li { font-size: var(--body-size); line-height: 1.38; }
+
+  /* sidebar: no colored boxes */
+  .pokedex-card { border: none; border-top: 1.6pt solid #111111; border-radius: 0; background: transparent; overflow: visible; }
+  .pokedex-head { background: none; color: #111111; padding: 1mm 0 0.8mm 0; border-bottom: 0.6pt solid #9CA3AF; }
+  .pokedex-title { color: #111111; font-size: 9.5pt; }
+  .p-no, .p-type { background: transparent; color: #374151; padding: 0; font-size: 7.6pt; border-radius: 0; }
+  .pokedex-body { background: transparent; padding: 1.2mm 0 0 0; }
+  .friend-desc { font-size: var(--body-size); line-height: 1.36; }
+  .mini-card { border: none; border-top: 1.6pt solid #111111; border-radius: 0; background: transparent; padding: 0; }
+  .mini-head { margin: 1mm 0 0.8mm 0; padding-bottom: 0.8mm; border-bottom: 0.6pt solid #9CA3AF; }
+  .mini-label { color: #111111; font-size: 9.5pt; }
+  .mini-tag { background: transparent; border: none; color: #374151; padding: 0; font-size: 7.6pt; }
+  .mini-news-title { font-size: 10pt; }
+  .mini-news-body { font-size: var(--body-size); line-height: 1.38; }
+  .mini-split .seal-photo { margin: 1.4mm 0 0 0; display: block; width: 100%; }
+  .mini-split .seal-photo img { width: 100%; display: block; height: auto; aspect-ratio: 1920 / 1376; object-fit: cover; object-position: center center; border: 0.6pt solid #9CA3AF; border-radius: 0; }
+  .mini-split .seal-photo .photo-cap { font-size: 6.6pt; }
+
+  /* play corners keep warm colored boxes */
+  .play-card .play-body { background: #FFF7EA; }
+  .play-card:not(.orange-frame) .play-body { background: #F0FDFA; }
+
+  /* quiz: no colored box */
+  .quiz-section { margin-top: 0; border: none; border-top: 1.6pt solid #111111; border-bottom: 0.6pt solid #9CA3AF; border-radius: 0; background: transparent; overflow: visible; }
+  .quiz-head { background: transparent; color: #111111; padding: 1mm 0 0.8mm 0; border-bottom: 0.6pt solid #9CA3AF; }
+  .quiz-title { color: #111111; font-size: 9.5pt; }
+  .quiz-sub { color: #374151; font-size: 8pt; }
+  .quiz-ans { color: #374151; font-size: 7.6pt; }
+  .quiz-grid { padding: 1.4mm 0; gap: var(--gap); grid-template-columns: 1fr 1fr; }
+  .q-item { background: transparent; border: none; border-radius: 0; padding: 0; }
+  .q-badge.poke, .q-badge.sci { background: transparent; padding: 0; font-size: 8pt; }
+  .q-badge.poke { color: #C25E0A; }
+  .q-badge.sci { color: #0F766E; }
+  .q-text { font-size: var(--body-size); }
+  .q-opts { font-size: var(--body-size); }
+
+  /* learn: no colored boxes */
+  .learn-section { margin-top: 0; grid-template-columns: 1.08fr 1fr 1fr; gap: var(--gap); }
+  .learn-card, .learn-card.teal-card { border: none; border-top: 1.6pt solid #111111; border-radius: 0; background: transparent; overflow: visible; }
+  .learn-head, .learn-card.teal-card .learn-head { background: transparent; border-bottom: 0.6pt solid #9CA3AF; padding: 1mm 0 0.8mm 0; }
+  .learn-pill { background: transparent; color: #374151; padding: 0; font-size: 7.6pt; }
+  .learn-body { padding: 1.2mm 0 0 0; }
+  .proverb-box { background: transparent; border: none; border-radius: 0; padding: 0; }
+  .proverb-desc, .vocab-item { font-size: var(--body-size); line-height: 1.36; }
+  .trace-note { font-size: var(--body-size); }
+  .footer { margin-top: 0; border-top-color: #111111; }
+  .footer-page { background: transparent; color: #111111; padding: 0; }
+
+  /* v6 compact pass */
+  :root { --body-size: 8.6pt; }
+  .page { padding: 3.5mm 8mm 2.5mm 8mm; }
+  .masthead { padding-top: 0.2mm; }
+  .mast-title { font-size: 27pt; }
+  .nyt-double-rule { margin-top: 0.2mm; }
+  .meta-bar { padding: 0.6mm 0.5mm 0.5mm 0.5mm; }
+  .today-card p { line-height: 1.3; }
+  .article-cols { line-height: 1.34; margin-bottom: 1.4mm; }
+  .article-cols p { margin-bottom: 0.9mm; }
+  .sub-box p, .sub-box li { line-height: 1.32; }
+  .moon-photo { margin-bottom: 1.4mm; }
+  .moon-photo img { height: 42.6mm; object-fit: contain; background: #000; }
+  .kicker-row { margin-bottom: 0.6mm; }
+  .friend-img-wrap { height: 27mm; }
+  .hidden-img-box { width: 50mm; }
+  .kr-line, .en-line { height: 9.6mm; }
+  .kr-trace-text, .en-trace-text { font-size: 12.4pt; }
+  .en-line .l-top { top: 1mm; }
+  .en-line .l-mid { top: 3.9mm; }
+  .en-line .l-base { top: 6.9mm; }
+  .en-line .l-desc { top: 9.2mm; }
+  .en-trace-text { top: 2.5mm; }
+  .footer { line-height: 1.3; }
+
+  /* v6: body + sub boxes side by side */
+  .body-row { display: grid; grid-template-columns: 1.5fr 1fr; column-gap: var(--gap); align-items: start; flex: 1; }
+  .body-row .article-cols { margin-bottom: 0; }
+  .body-row .sub-boxes { grid-template-columns: 1fr; gap: 2.2mm; align-content: start; }
+
+  /* v6: hero row = moon photo + sub boxes */
+  .hero-row { display: grid; grid-template-columns: auto 1fr; column-gap: var(--gap); align-items: stretch; margin-bottom: 1.6mm; }
+  .hero-row .moon-photo { width: auto; margin: 0; }
+  .hero-row .moon-photo img { width: 42.6mm; height: 42.6mm; object-fit: cover; background: #000; }
+  .hero-row .sub-boxes { grid-template-columns: 1fr; gap: 2mm; align-content: start; }
+  .body-row { display: block; }
+
+  /* v6 seal crop ratio */
+  .mini-split .seal-photo img { aspect-ratio: 1920 / 1075; }
+
+  /* v6 fit pass */
+  .friend-img-wrap { height: 24mm; }
+  .mini-split .seal-photo { margin-top: 1mm; }
+  .play-body { padding: 1.3mm 2mm; }
+  .hidden-img-box { width: 48mm; }
+  .kr-line, .en-line { height: 9.2mm; }
+  .kr-lines, .en-lines { gap: 1.8mm; }
+  .trace-note { margin-bottom: 0.8mm; }
+  .en-line .l-top { top: 0.9mm; }
+  .en-line .l-mid { top: 3.7mm; }
+  .en-line .l-base { top: 6.6mm; }
+  .en-line .l-desc { top: 8.8mm; }
+  .en-trace-text { top: 2.3mm; }
+  .quiz-grid { padding: 1.1mm 0; }
+  .footer { padding-top: 0.6mm; }
+
+  /* v6 fit pass 2 */
+  .page { padding: 3mm 8mm 2.2mm 8mm; }
+  .mast-title { font-size: 25pt; }
+  .hidden-img-box { width: 44mm; }
+  .hidden-list { gap: 0.8mm; }
+  .today-strip { padding: 0.2mm 0 1mm 0; }
+  .today-card p { line-height: 1.27; }
+  .article-cols { line-height: 1.3; }
+  .sub-box p, .sub-box li { line-height: 1.28; }
+  .quiz-head { padding-top: 0.7mm; padding-bottom: 0.6mm; }
+  .learn-head, .learn-card.teal-card .learn-head { padding-top: 0.7mm; padding-bottom: 0.6mm; }
+  .learn-body { padding-top: 0.9mm; }
+  .proverb-box { margin-bottom: 0.8mm; }
+
+  /* v6 fit pass 3: tracing lines side by side */
+  .kr-lines, .en-lines { display: grid; grid-template-columns: 1fr 1fr; column-gap: var(--gap); row-gap: 0; }
+  .kr-line, .en-line { height: 10mm; }
+  .kr-trace-text { font-size: 11.5pt; letter-spacing: 0.2px; padding: 0; }
+  .kr-line { padding-left: 1mm; }
+  .en-line { padding-left: 1mm; }
+  .en-trace-text { font-size: 12pt; left: 1.2mm; top: 2.6mm; }
+  .en-line .l-top { top: 1mm; }
+  .en-line .l-mid { top: 4.1mm; }
+  .en-line .l-base { top: 7.2mm; }
+  .en-line .l-desc { top: 9.6mm; }
+
+  /* v6 fit pass 4 */
+  .hidden-img-box { align-self: start; }
+  .hidden-list { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2mm 2mm; }
+  .hidden-list li { font-size: var(--body-size); white-space: nowrap; }
+  .hidden-list-box { justify-content: flex-start; gap: 2.5mm; }
+  .friend-img-wrap { height: 21mm; }
+  .seal-photo { position: relative; }
+  .mini-split .seal-photo .photo-cap { position: absolute; right: 1.5mm; bottom: 1mm; margin: 0; color: #FFFFFF; font-size: 6.2pt; text-shadow: 0 0 2px #000, 0 0 3px #000; }
+
+  /* v6 fit pass 5 */
+  .learn-section { grid-template-columns: 1.42fr 1fr 1fr; }
+  .footer { font-size: 6.2pt; line-height: 1.25; }
+
+  /* v6 fit pass 6: stacked tracing lines, tighter footer */
+  .kr-lines, .en-lines { display: flex; flex-direction: column; gap: 1.6mm; justify-content: center; }
+  .kr-line, .en-line { height: 9.4mm; padding-left: 2mm; }
+  .kr-trace-text { font-size: 12.4pt; letter-spacing: 0.6px; }
+  .en-trace-text { font-size: 12.4pt; left: 2mm; top: 2.4mm; }
+  .en-line .l-top { top: 0.9mm; }
+  .en-line .l-mid { top: 3.8mm; }
+  .en-line .l-base { top: 6.7mm; }
+  .en-line .l-desc { top: 9.0mm; }
+  .page { padding-bottom: 0.8mm; }
+  .footer { padding-top: 0.5mm; line-height: 1.22; }
+
+  /* v6 fit pass 7: tracing side by side, nowrap, smaller trace glyphs */
+  .kr-lines, .en-lines { display: grid; grid-template-columns: 1fr 1fr; column-gap: 2.5mm; row-gap: 0; align-content: center; }
+  .kr-line, .en-line { height: 10.5mm; padding-left: 1.2mm; }
+  .kr-trace-text { font-size: 10.6pt; letter-spacing: 0; white-space: nowrap; }
+  .en-trace-text { font-size: 11pt; left: 1.2mm; top: 2.7mm; white-space: nowrap; }
+  .en-line .l-top { top: 1mm; }
+  .en-line .l-mid { top: 4.3mm; }
+  .en-line .l-base { top: 7.6mm; }
+  .en-line .l-desc { top: 10.1mm; }
+  .footer { font-size: 5.9pt; }
+
+  /* v6 gap unification to 12px */
+  .hero-row .sub-boxes { gap: var(--gap); }
+  .hidden-wrap { gap: var(--gap); }
+
+  /* v6 seal caption below photo */
+  .mini-split .seal-photo .photo-cap { position: static; margin-top: 0.4mm; color: #475569; font-size: 6.2pt; text-shadow: none; text-align: center; }
+
+  /* v6 fit pass 8 */
+  .page { padding-top: 2.2mm; padding-bottom: 0.6mm; }
+  .mast-title { font-size: 23pt; }
+  .nyt-top-rule { margin-bottom: 0.2mm; }
+
+  /* v6 fit pass 9 */
+  .masthead { padding-top: 0; }
+  .mast-title { font-size: 21pt; line-height: 0.95; }
+  .ear { padding: 0.4mm 1.8mm; }
+  .meta-bar { padding: 0.4mm 0.5mm 0.4mm 0.5mm; }
+  .nyt-double-rule { height: 0.9mm; margin-top: 0.1mm; }
+
+  /* v6 fit pass 10 */
+  .footer { font-size: 5.5pt; }
+  .footer-page { font-size: 6pt; }
+
+  /* ===== v7: maze -> easy 4x4 sudoku ===== */
+  .sudoku-box { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.2mm; width: 100%; height: 100%; }
+  .sudoku-rule { font-size: 7.4pt; font-weight: 800; color: #0F766E; text-align: center; line-height: 1.2; white-space: nowrap; }
+  table.sudoku { border-collapse: collapse; table-layout: fixed; width: 32mm; height: 32mm; background: #FFFFFF; border: 2.2pt solid #0F4C46; }
+  table.sudoku td { width: 8mm; height: 8mm; padding: 0; text-align: center; vertical-align: middle; background: #FFFFFF; border: 0.6pt solid #6B7280; font-size: 15pt; font-weight: 900; color: #111111; line-height: 1; font-family: "Noto Sans CJK KR", sans-serif; }
+  table.sudoku td.bx-r { border-right: 2.2pt solid #0F4C46; }
+  table.sudoku td.bx-b { border-bottom: 2.2pt solid #0F4C46; }
+
+  /* v7 fit: keep play row height equal to v6 */
+  .sudoku-box { gap: 1mm; }
+  table.sudoku { width: 29mm; height: 29mm; }
+  table.sudoku td { width: 7.25mm; height: 7.25mm; font-size: 14pt; }
+
+  /* v7 fit 2: match v6 play row height (44.29mm) */
+  table.sudoku { width: 30mm; height: 30mm; }
+  table.sudoku td { width: 7.5mm; height: 7.5mm; font-size: 14.5pt; }
 </style>
 </head>
 <body>
-<div class="preview-toolbar">
-  <div class="tb-left">
-    <span class="tb-badge">A4 1장 출력 샘플</span>
-    <span>인쇄 설정에서 <strong>용지: A4 · 여백: 없음(0) · 배경 그래픽: 체크</strong>를 선택해 주세요.</span>
-  </div>
-  <div class="tb-actions">
-    <a class="tb-btn tb-btn-ghost" href="./index.html">← 양식 안내</a>
-    <button class="tb-btn tb-btn-primary" onclick="window.print()">🖨️ PDF 저장 / 인쇄</button>
-  </div>
-</div>
-
-<div class="sheet-wrap">
 <div class="page">
 
-  <!-- 1. MASTHEAD -->
+  <!-- 1. MASTHEAD (Readable New York Times Classic Style) -->
   <header class="masthead">
     <div class="nyt-top-rule"></div>
     <div class="masthead-banner">
@@ -1061,13 +1233,13 @@
       </div>
       <div class="mast-title">Kim Paper</div>
       <div class="mast-right">
-        <div class="ear"><span class="ear-small">VOL. 1 · NO. 1</span>우리집 에디션</div>
+        <div class="ear"><span class="ear-small">VOL. 1 · NO. 1</span>포켓몬 에디션</div>
       </div>
     </div>
     <div class="nyt-double-rule"></div>
     <div class="meta-bar">
-      <span>제1호 (샘플 양식)</span>
-      <span>2026년 MM월 DD일 요일</span>
+      <span>제1호</span>
+      <span>2026년 12월 24일 목요일</span>
       <span>구독자: 김신문(金新聞 · Kimpaper)</span>
     </div>
   </header>
@@ -1075,25 +1247,25 @@
   <!-- 2. WEATHER STRIP -->
   <section class="weather-strip">
     <div class="weather-left">
-      <span class="w-badge">오늘 우리 동네 날씨</span>
-      <span>맑고 포근함 · 최저 <strong>2°C</strong> / 최고 <strong>11°C</strong> · 강수확률 <strong>10%</strong> · 미세먼지 <strong style="color:#0F766E;">‘좋음’</strong></span>
+      <span class="w-badge">오늘 서울 종로구 날씨</span>
+      <span>대체로 흐림 · 최저 <strong>-2°C</strong> / 최고 <strong>5°C</strong> · 강수확률 <strong>0%</strong> · 미세먼지 <strong style="color:#DC2626;">‘나쁨’</strong></span>
     </div>
-    <div class="w-tip">옷차림 팁: 가벼운 외투를 입고 신나게 뛰어놀아요!</div>
+    <div class="w-tip">옷차림 팁: 따뜻한 겨울 외투와 마스크를 꼭 챙겨요!</div>
   </section>
 
   <!-- 2-b. TODAY INFO STRIP -->
   <section class="today-strip">
     <div class="today-card">
-      <div class="today-label">📅 오늘은 어떤 날?</div>
-      <p>오늘의 절기나 기념일을 <strong>한글</strong>(<span class="han">English</span> · <span class="han">漢字</span>)로 함께 알려줘요. 계절이 바뀌는 자연의 변화도 아이 눈높이로 담아요.</p>
+      <div class="today-label">🎄 오늘은 어떤 날?</div>
+      <p>오늘은 <strong>크리스마스 이브</strong>(<span class="han">Christmas Eve</span> · 성탄전야 <span class="han">聖誕前夜</span>)예요. 2026년 동지(<span class="han">冬至</span>, 12월 22일)가 막 지나, 낮이 조금씩 길어지기 시작하는 겨울이에요.</p>
     </div>
     <div class="today-card teal">
       <div class="today-label">🚀 오늘의 역사</div>
-      <p><strong>YYYY년 MM월 DD일</strong>, 이 날짜에 실제로 일어났던 신기하고 뜻깊은 역사 사건 1가지를 짧은 이야기로 소개해요.</p>
+      <p><strong>1968년 12월 24일</strong>, 달 궤도를 돌던 아폴로 8호 우주비행사들이 달 너머로 떠오르는 지구를 처음으로 사진에 담았어요. 이 사진을 ‘지구돋이(Earthrise)’라고 불러요.</p>
     </div>
     <div class="today-card cream">
       <div class="today-label">🎂 오늘의 생일 인물</div>
-      <p><strong>홍길동(<span class="han">洪吉童</span> · Hong Gil-dong)</strong> · YYYY년 MM월 DD일생<br>오늘 태어난 역사적 인물의 한글·한자·영문 이름과 업적을 전해요.</p>
+      <p><strong>유득공(<span class="han">柳得恭</span> · Yu Deuk-gong)</strong> · 1748년 12월 24일생<br>조선 후기의 실학자로, 《발해고》를 써서 발해도 우리 역사라고 알렸어요.</p>
     </div>
   </section>
 
@@ -1102,37 +1274,46 @@
     <article class="main-story">
       <div class="kicker-row">
         <span class="kicker">오늘의 속보</span>
-        <span class="kicker-tag">우주 · 과학</span>
+        <span class="kicker-tag">우주 · 천문</span>
       </div>
-      <h1 class="headline">오늘 밤하늘에 크고 환한 ‘슈퍼문’이 떠올라요!</h1>
-      <div class="subhead">지구와 가장 가까워지는 보름달 이야기… 해 질 무렵 동쪽 하늘을 살펴봐요!</div>
+      <h1 class="headline">크리스마스 이브 밤하늘에 커다란 ‘슈퍼문’이 떠요!</h1>
+      <div class="subhead">약 9년 만에 지구와 가장 가까워지는 보름달… 해 질 무렵 동쪽 하늘을 살펴봐요!</div>
 
-      <div class="article-cols">
+
+      <div class="hero-row">
         <figure class="moon-photo">
           <img src="assets/photo-supermoon.jpg" alt="실제 슈퍼문 사진">
-          <figcaption class="photo-cap">실제 슈퍼문 사진</figcaption>
+          <figcaption class="photo-cap">실제 슈퍼문 사진 (2015.9.27)</figcaption>
         </figure>
-        <p>오늘 밤하늘에는 평소보다 훨씬 크고 밝게 빛나는 보름달인 <strong>‘슈퍼문’</strong>이 떠올라요. 달이 지구를 타원 모양으로 돌면서 가장 가까워지는 날에만 만날 수 있는 특별한 우주 쇼예요.</p>
-        <p>가장 멀 때보다 달의 크기는 최대 14% 더 커 보이고, 밝기는 약 30%나 더 환하게 빛난답니다. 우리 아이가 좋아하는 우주·자연·동물 분야의 실제 최신 뉴스를 쉬운 해요체로 정리해 드려요.</p>
-        <p>폭력적이거나 자극적인 사건, 어려운 정치 뉴스는 제외하고 아이가 세상을 호기심 가득한 눈으로 바라볼 수 있는 따뜻한 소식만 골라 담아요.</p>
-        <p>기사 속에 나오는 조금 낯선 낱말은 본문에서 쉽게 풀어 쓰고, 하단의 ‘오늘의 낱말’ 코너에서 한 번 더 복습할 수 있어요.</p>
-      </div>
-
       <div class="sub-boxes">
         <div class="sub-box">
           <div class="sub-box-title">💡 왜 그럴까요?</div>
-          <p>달의 크기가 진짜로 커지는 건 아니에요! 달은 지구 주위를 살짝 길쭉한 <strong>타원</strong> 길로 돌아요. 그래서 지구와 가까워질 때 보름달이 뜨면 훨씬 크고 환하게 보인답니다.</p>
+          <p>달의 크기가 진짜로 커지는 건 아니에요! 달은 지구 둘레를 동그라미가 아니라 살짝 길쭉한 <strong>타원</strong> 모양 길로 돌아요. 그래서 지구에 아주 가까이 왔을 때 보름달이 되면 더 크고 밝게 보인답니다.</p>
         </div>
         <div class="sub-box teal-accent">
           <div class="sub-box-title">✅ 이렇게 해요! 3가지</div>
           <ol>
-            <li>해 질 무렵 창밖이나 공원에서 동쪽 하늘을 함께 올려다봐요.</li>
-            <li>달이 어떤 모양과 색깔인지 가족과 이야기를 나눠요.</li>
-            <li>저녁 공기가 쌀쌀할 수 있으니 따뜻한 겉옷을 챙겨요.</li>
+            <li>오후 5시 20분쯤 창문이나 베란다에서 동쪽 하늘을 찾아봐요.</li>
+            <li>밖에 나갈 때는 따뜻한 외투와 마스크를 꼭 챙겨 입어요.</li>
+            <li>구름에 가려 안 보이면 내일 성탄절 저녁에 다시 찾아봐요!</li>
           </ol>
         </div>
       </div>
-    </article>
+      </div>
+
+      <div class="article-cols">
+        <div class="article-col left-col">
+          <p>크리스마스 이브인 오늘 밤, 올해 가장 크고 환한 보름달인 <strong>‘슈퍼문’</strong>이 떠올라요. 한국천문연구원과 미국 항공우주국(NASA)에 따르면 오늘 뜨는 보름달은 2018년 1월 이후 약 9년 만에 지구와 가장 가까워지는 아주 특별한 달이에요.</p>
+          <p>보통 지구에서 달까지의 거리는 약 38만 4,400km이지만, 오늘 오후 5시 29분에는 약 35만 6,700km까지 쑥 가까워져요. 가장 멀 때보다 크기는 최대 14% 더 커 보이고, 밝기는 약 30%나 더 환하게 빛난답니다.</p>
+        </div>
+        <div class="article-col right-col">
+          
+          <p>수도권에서는 오늘 오후 5시 19분쯤 동쪽 하늘에서 둥근 달이 떠오르기 시작해요. 추운 12월에 뜨는 보름달이라서 겨울의 달이라는 뜻으로 <strong>‘콜드문(Cold Moon)’</strong>이라고도 불러요.</p>
+          <p>오늘 밤에는 구름이 많을 수 있지만, 해 질 무렵 동쪽 하늘을 잘 살펴보면 환한 슈퍼문을 만날 수 있어요. 만약 구름에 가려 잘 안 보이더라도 내일 크리스마스 저녁에 크고 둥근 보름달을 다시 볼 수 있답니다.</p>
+        </div>
+      </div>
+
+</article>
 
     <aside class="sidebar">
       <div class="pokedex-card">
@@ -1148,7 +1329,7 @@
             <img src="assets/dragonite-official-cropped.png" alt="공식 망나뇽 일러스트">
           </div>
           <div class="friend-name">망나뇽 (Dragonite)</div>
-          <p class="friend-desc">지구를 16시간 만에 한 바퀴 날 수 있는 다정하고 듬직한 드래곤 포켓몬이에요. 공식 원본 이미지를 그대로 넣었어요!</p>
+          <p class="friend-desc">지구를 16시간 만에 한 바퀴 날 수 있는 다정하고 듬직한 드래곤 포켓몬! 신문이와 슈퍼문을 보러 날아가요.</p>
         </div>
       </div>
 
@@ -1157,11 +1338,13 @@
           <span class="mini-label">📰 작은 뉴스</span>
           <span class="mini-tag">동물</span>
         </div>
-        <div class="mini-news-title">눈밭에서 데굴데굴! 신난 동물 친구 이야기</div>
-        <p class="mini-news-body">전 세계 동물원이나 자연에서 전해지는 귀엽고 신기한 최신 소식 1건을 실제 사진과 함께 짧고 재미있게 소개해요.</p>
+        <div class="mini-news-title">눈밭에서 데굴데굴! 찹쌀떡 된 스타 물범</div>
+        <div class="mini-split">
+        <p class="mini-news-body">폴란드 보리세프 동물원에 사는 26살 회색물범 ‘다비드’가 하얀 눈밭 위를 데굴데굴 구르는 영상이 큰 인기를 끌고 있어요. 온몸에 눈가루가 묻어 찹쌀떡이나 슈가파우더 도넛처럼 보여요! 가을에는 낙엽 옷을 입어 1,000만 번 넘게 사랑받은 스타 물범이랍니다.</p>
         <div class="seal-photo">
-          <img src="assets/photo-seal-snow.jpg" alt="눈밭 위 회색물범">
-          <div class="photo-cap">눈밭 위의 회색물범 실제 사진</div>
+          <img src="assets/photo-seal-face-v6.jpg" alt="얼굴이 다 보이는 회색물범 사진">
+          <div class="photo-cap">회색물범 얼굴 실제 사진 (사진: Wikimedia Commons)</div>
+        </div>
         </div>
       </div>
     </aside>
@@ -1177,7 +1360,7 @@
       <div class="play-body">
         <div class="hidden-wrap">
           <div class="hidden-img-box">
-            <img src="assets/hidden-dragonite-official-v5.jpg" alt="공식 망나뇽 크리스마스 눈밭 숨은그림찾기">
+            <img src="assets/hidden-dragonite-official-v5.jpg" alt="망나뇽 크리스마스 이브 눈밭 숨은그림찾기">
           </div>
           <div class="hidden-list-box">
             <ul class="hidden-list">
@@ -1199,85 +1382,78 @@
 
     <div class="play-card">
       <div class="play-head">
-        <span class="play-title">🔢 쉬운 스도쿠</span>
-        <span class="play-hint">4×4 · 숫자 1~4</span>
+        <span class="play-title">🧩 망나뇽 쉬운 스도쿠</span>
+        <span class="play-hint">입문 4×4</span>
       </div>
       <div class="play-body">
-        <div class="sudoku-wrap">
-          <table class="sudoku" aria-label="쉬운 4×4 스도쿠">
-            <tr><td class="">1</td><td class="bx-r">3</td><td class=""></td><td class="">2</td></tr>
-            <tr><td class="bx-b"></td><td class="bx-r bx-b">2</td><td class="bx-b"></td><td class="bx-b">3</td></tr>
-            <tr><td class="">3</td><td class="bx-r"></td><td class="">2</td><td class=""></td></tr>
-            <tr><td class="">2</td><td class="bx-r"></td><td class="">3</td><td class="">1</td></tr>
+        <div class="sudoku-box">
+          <div class="sudoku-rule">가로·세로·네모에 1~4를 한 번씩 써요!</div>
+          <table class="sudoku">
+            <tr><td></td><td class="bx-r">4</td><td>3</td><td></td></tr>
+            <tr><td class="bx-b">2</td><td class="bx-r bx-b">3</td><td class="bx-b">4</td><td class="bx-b"></td></tr>
+            <tr><td>4</td><td class="bx-r"></td><td>1</td><td></td></tr>
+            <tr><td>3</td><td class="bx-r"></td><td>2</td><td>4</td></tr>
           </table>
-          <div class="sudoku-help">
-            <div class="sudoku-rule-title">이렇게 풀어요!</div>
-            <div class="sudoku-rule">가로줄, 세로줄, 굵은 칸(2×2) 안에 <b>1, 2, 3, 4</b>가 한 번씩만 들어가요.</div>
-            <div class="sudoku-rule">빈칸에 알맞은 숫자를 연필로 써 보세요.</div>
-            <div class="sudoku-nums"><span>1</span><span>2</span><span>3</span><span>4</span></div>
-            <div class="sudoku-done"><span class="chk"></span> 다 풀었어요!</div>
-          </div>
         </div>
       </div>
     </div>
-
   </section>
 
-  <!-- 5. QUIZ CORNER -->
+  <!-- 5. QUIZ CORNER (2 Dragonite + 2 General/Science) -->
   <section class="quiz-section">
     <div class="quiz-head">
       <div class="quiz-head-left">
-        <span class="quiz-title">🧠 캐릭터 &amp; 상식 퀴즈 코너</span>
+        <span class="quiz-title">🐉 망나뇽 &amp; 상식 퀴즈 코너</span>
         <span class="quiz-sub">정답 번호에 동그라미를 쳐 봐요!</span>
       </div>
-      <span class="quiz-ans">정답: Q1 ① · Q2 ② · Q3 ②슈퍼문 · Q4 ②얼음</span>
+      <span class="quiz-ans">정답: Q1 ②드래곤·비행 · Q2 ①망나뇽 · Q3 ②슈퍼문 · Q4 ②얼음</span>
     </div>
     <div class="quiz-grid">
       <div class="q-item">
         <div class="q-top">
-          <span class="q-badge poke">캐릭터 Q1</span>
-          <span class="q-text">아이가 좋아하는 캐릭터의 특징을 맞히는 첫 번째 퀴즈 자리예요.</span>
+          <span class="q-badge poke">포켓몬 Q1</span>
+          <span class="q-text">하늘을 쌩쌩 나는 망나뇽은 어떤 타입의 포켓몬일까요?</span>
         </div>
-        <div class="q-opts"><span>① 보기 1</span><span>② 보기 2</span><span>③ 보기 3</span></div>
+        <div class="q-opts"><span>① 불꽃·물</span><span>② 드래곤·비행</span><span>③ 풀·전기</span></div>
       </div>
       <div class="q-item">
         <div class="q-top">
-          <span class="q-badge poke">캐릭터 Q2</span>
-          <span class="q-text">좋아하는 캐릭터의 친구나 능력을 맞히는 두 번째 퀴즈 자리예요.</span>
+          <span class="q-badge poke">포켓몬 Q2</span>
+          <span class="q-text">미뇽이 신뇽으로 자란 다음, 마지막에 진화하는 포켓몬은?</span>
         </div>
-        <div class="q-opts"><span>① 보기 1</span><span>② 보기 2</span><span>③ 보기 3</span></div>
+        <div class="q-opts"><span>① 망나뇽</span><span>② 고라파덕</span><span>③ 잠만보</span></div>
       </div>
       <div class="q-item">
         <div class="q-top">
           <span class="q-badge sci">과학 Q3</span>
-          <span class="q-text">지구와 아주 가까워져 더 크고 밝게 보이는 보름달 이름은?</span>
+          <span class="q-text">지구와 아주 가까워져 더 크고 밝게 보이는 보름달은?</span>
         </div>
         <div class="q-opts"><span>① 반달</span><span>② 슈퍼문</span><span>③ 초승달</span></div>
       </div>
       <div class="q-item">
         <div class="q-top">
           <span class="q-badge sci">상식 Q4</span>
-          <span class="q-text">물이 0도보다 차가워져 단단하게 얼면 무엇이 될까요?</span>
+          <span class="q-text">물이 아주 차갑게 얼면 무엇으로 변할까요?</span>
         </div>
         <div class="q-opts"><span>① 구름</span><span>② 얼음</span><span>③ 바람</span></div>
       </div>
     </div>
   </section>
 
-  <!-- 6. BOTTOM LEARNING & WRITING (3 COLUMNS) -->
+  <!-- 6. BOTTOM LEARNING & TRACING ZONE -->
   <section class="learn-section">
     <div class="learn-card">
       <div class="learn-head">
-        <span class="learn-title">📖 속담 · 낱말</span>
-        <span class="learn-pill">오늘의 배움</span>
+        <span class="learn-title">📖 속담 · 오늘의 낱말</span>
+        <span class="learn-pill">어휘 쑥쑥</span>
       </div>
       <div class="learn-body">
         <div class="proverb-box">
-          <div class="proverb-phrase">“시작이 반이다”</div>
-          <div class="proverb-desc"><strong>뜻:</strong> 첫걸음을 떼면 절반은 해낸 셈이에요. <strong>예:</strong> 신문 읽기도 한 줄부터 시작해 봐요!</div>
+          <div class="proverb-phrase">“하늘의 별 따기”</div>
+          <div class="proverb-desc"><strong>뜻:</strong> 이루기 아주 어려운 일을 뜻해요. <strong>예:</strong> 구름 많은 밤에 별을 찾는 건 하늘의 별 따기 같아요!</div>
         </div>
-        <div class="vocab-item"><span class="vocab-word">① 슈퍼문:</span> 지구와 가까워져 아주 크게 보이는 보름달이에요.</div>
-        <div class="vocab-item"><span class="vocab-word">② 타원:</span> 동그라미를 살짝 길쭉하게 누른 모양이에요.</div>
+        <div class="vocab-item"><span class="vocab-word">① 슈퍼문:</span> 지구와 가까워져 더 크고 밝게 보이는 보름달이에요.</div>
+        <div class="vocab-item"><span class="vocab-word">② 타원:</span> 동그라미를 살짝 길쭉하게 늘린 달걀 모양이에요.</div>
       </div>
     </div>
 
@@ -1289,8 +1465,8 @@
       <div class="learn-body">
         <div class="trace-note">연한 글씨 위를 연필로 또박또박 따라 써 봐요.</div>
         <div class="kr-lines">
-          <div class="kr-line"><span class="kr-trace-text">반짝반짝 슈퍼문</span></div>
-          <div class="kr-line"><span class="kr-trace-text">오늘도 즐거운 하루</span></div>
+          <div class="kr-line"><span class="kr-trace-text">망나뇽과 슈퍼문</span></div>
+          <div class="kr-line"><span class="kr-trace-text">반짝반짝 보름달</span></div>
         </div>
       </div>
     </div>
@@ -1305,11 +1481,11 @@
         <div class="en-lines">
           <div class="en-line">
             <span class="l-top"></span><span class="l-mid"></span><span class="l-base"></span><span class="l-desc"></span>
-            <span class="en-trace-text">Super Moon</span>
+            <span class="en-trace-text">Dragonite</span>
           </div>
           <div class="en-line">
             <span class="l-top"></span><span class="l-mid"></span><span class="l-base"></span><span class="l-desc"></span>
-            <span class="en-trace-text">Kim Paper</span>
+            <span class="en-trace-text">Super Moon</span>
           </div>
         </div>
       </div>
@@ -1319,14 +1495,13 @@
   <!-- 7. FOOTER -->
   <footer class="footer">
     <div class="footer-memo">
-      <strong>엄마·아빠께:</strong> 저녁 식사 뒤 아이와 신문을 함께 읽으며 퀴즈와 따라쓰기를 즐겨 보세요.
-      &nbsp;|&nbsp; <strong>생략한 주요 뉴스:</strong> 정치·경제·자극적 사건 소식은 아이 눈높이에 맞춰 제외했습니다.
-      &nbsp;|&nbsp; <strong>출처:</strong> 기상청 · 최신 어린이 맞춤 뉴스
+      <strong>엄마·아빠께:</strong> 오늘 저녁 동쪽 하늘에서 슈퍼문을 함께 찾아보며 달의 타원 궤도 이야기를 나누어 보세요.
+      &nbsp;|&nbsp; <strong>생략한 주요 뉴스:</strong> 증시(코스피 5,300선 근접)·국내외 정치 및 국제 분쟁 소식은 아이 눈높이에 맞춰 제외했습니다.
+      &nbsp;|&nbsp; <strong>출처:</strong> 동아일보(2026.12.24), 인사이트(2026.12.22), 에어코리아·기상청
     </div>
     <div class="footer-page">제1호 · 1면</div>
   </footer>
 
-</div>
 </div>
 </body>
 </html>
