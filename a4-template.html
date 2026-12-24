@@ -939,6 +939,28 @@
     display: block;
   }
 
+
+  /* v5 official Dragonite layout */
+  .pokedex-body {
+    padding: 1.2mm 2.2mm 1.6mm 2.2mm;
+    display: grid;
+    grid-template-columns: 27mm 1fr;
+    column-gap: 1.5mm;
+    align-items: center;
+    text-align: left;
+  }
+  .friend-img-wrap { height: 33mm; margin-bottom: 0; grid-row: 1 / span 2; }
+  .friend-img-wrap img { width: 100%; height: 100%; object-fit: contain; }
+  .friend-name { align-self: end; text-align: center; margin-bottom: 0.8mm; }
+  .friend-desc { align-self: start; text-align: center; font-size: 7.1pt; }
+  .hidden-wrap { grid-template-columns: auto 1fr; gap: 2.4mm; align-items: stretch; }
+  .hidden-img-box {
+    height: auto;
+    aspect-ratio: 1152 / 864;
+    width: 56mm;
+    background: #FFFFFF;
+  }
+  .hidden-img-box img { width: 100%; height: 100%; object-fit: contain; display: block; }
 </style>
 </head>
 <body>
@@ -1052,36 +1074,18 @@
     <aside class="sidebar">
       <div class="pokedex-card">
         <div class="pokedex-head">
-          <span class="pokedex-title">🧡 오늘의 친구</span>
+          <span class="pokedex-title">🐉 오늘의 친구</span>
           <div class="pokedex-badges">
-            <span class="p-no">NO. 000</span>
-            <span class="p-type">캐릭터 테마</span>
+            <span class="p-no">NO. 149</span>
+            <span class="p-type">드래곤·비행</span>
           </div>
         </div>
         <div class="pokedex-body">
           <div class="friend-img-wrap">
-            <svg viewBox="0 0 120 120" class="svg-photo" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="샘플 캐릭터 일러스트">
-  <rect width="120" height="120" fill="#FFFBF2"/>
-  <circle cx="60" cy="62" r="46" fill="#FEF3C7"/>
-  <!-- Cute friendly orange dragon sample -->
-  <path d="M22 68 Q12 46 34 48 Q38 62 32 74 Z" fill="#0F766E" stroke="#1E293B" stroke-width="2"/>
-  <path d="M98 68 Q108 46 86 48 Q82 62 88 74 Z" fill="#0F766E" stroke="#1E293B" stroke-width="2"/>
-  <ellipse cx="60" cy="76" rx="24" ry="26" fill="#F59E0B" stroke="#1E293B" stroke-width="2"/>
-  <ellipse cx="60" cy="80" rx="15" ry="18" fill="#FEF3C7"/>
-  <line x1="47" y1="76" x2="73" y2="76" stroke="#D97706" stroke-width="1.3"/>
-  <line x1="48" y1="84" x2="72" y2="84" stroke="#D97706" stroke-width="1.3"/>
-  <circle cx="60" cy="46" r="19" fill="#F59E0B" stroke="#1E293B" stroke-width="2"/>
-  <path d="M51 30 Q42 16 48 16" fill="none" stroke="#D97706" stroke-width="2.5" stroke-linecap="round"/>
-  <path d="M69 30 Q78 16 72 16" fill="none" stroke="#D97706" stroke-width="2.5" stroke-linecap="round"/>
-  <polygon points="60,22 56,31 64,31" fill="#FEF3C7" stroke="#1E293B" stroke-width="1.5"/>
-  <circle cx="53" cy="45" r="2.8" fill="#1E293B"/><circle cx="67" cy="45" r="2.8" fill="#1E293B"/>
-  <circle cx="52" cy="44" r="1" fill="#FFFFFF"/><circle cx="66" cy="44" r="1" fill="#FFFFFF"/>
-  <path d="M54 53 Q60 58 66 53" fill="none" stroke="#1E293B" stroke-width="2" stroke-linecap="round"/>
-  <circle cx="47" cy="50" r="3" fill="#FB923C" opacity="0.6"/><circle cx="73" cy="50" r="3" fill="#FB923C" opacity="0.6"/>
-</svg>
+            <img src="assets/dragonite-official-cropped.png" alt="공식 망나뇽 일러스트">
           </div>
-          <div class="friend-name">좋아하는 캐릭터</div>
-          <p class="friend-desc">아이가 좋아하는 캐릭터의 대표 색감으로 신문 전체 디자인을 통일해 흥미를 쑥쑥 높여요!</p>
+          <div class="friend-name">망나뇽 (Dragonite)</div>
+          <p class="friend-desc">지구를 16시간 만에 한 바퀴 날 수 있는 다정하고 듬직한 드래곤 포켓몬이에요. 공식 원본 이미지를 그대로 넣었어요!</p>
         </div>
       </div>
 
@@ -1115,60 +1119,22 @@
   <section class="play-section">
     <div class="play-card orange-frame">
       <div class="play-head">
-        <span class="play-title">🔍 숨은그림찾기</span>
+        <span class="play-title">🔍 망나뇽 숨은그림찾기</span>
         <span class="play-hint">그림 속 6개를 찾아 동그라미!</span>
       </div>
       <div class="play-body">
         <div class="hidden-wrap">
           <div class="hidden-img-box">
-            <svg viewBox="0 0 280 120" class="svg-photo" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="샘플 숨은그림찾기">
-  <rect width="280" height="120" fill="#FFFDF7"/>
-  <!-- Room background lines -->
-  <line x1="0" y1="88" x2="280" y2="88" stroke="#CBD5E1" stroke-width="1.5"/>
-  <!-- Window with Star (1) -->
-  <rect x="14" y="12" width="54" height="44" rx="4" fill="#EFF6FF" stroke="#475569" stroke-width="1.8"/>
-  <line x1="41" y1="12" x2="41" y2="56" stroke="#475569" stroke-width="1.2"/>
-  <line x1="14" y1="34" x2="68" y2="34" stroke="#475569" stroke-width="1.2"/>
-  <polygon points="27,18 29,23 34,23 30,26 31,31 27,28 23,31 24,26 20,23 25,23" fill="#FBBF24" stroke="#92400E" stroke-width="1"/>
-  <!-- Tree with Bell (6) -->
-  <polygon points="120,14 95,52 145,52" fill="#A7F3D0" stroke="#0F766E" stroke-width="1.6"/>
-  <polygon points="120,34 88,78 152,78" fill="#6EE7B7" stroke="#0F766E" stroke-width="1.6"/>
-  <rect x="114" y="78" width="12" height="14" fill="#B45309"/>
-  <!-- Bell (6) -->
-  <path d="M128 45 Q128 38 134 38 Q140 38 140 45 L142 49 L126 49 Z" fill="#FDE047" stroke="#854D0E" stroke-width="1.2"/>
-  <circle cx="134" cy="50" r="1.8" fill="#854D0E"/>
-  <!-- Gift box (2) -->
-  <rect x="74" y="76" width="24" height="20" rx="2" fill="#FCA5A5" stroke="#991B1B" stroke-width="1.5"/>
-  <line x1="86" y1="76" x2="86" y2="96" stroke="#FEF08A" stroke-width="3"/>
-  <line x1="74" y1="86" x2="98" y2="86" stroke="#FEF08A" stroke-width="3"/>
-  <!-- Ball (3) -->
-  <circle cx="164" cy="86" r="10" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.6"/>
-  <path d="M154 86 A10 10 0 0 1 174 86 Z" fill="#EF4444" stroke="#1E293B" stroke-width="1.4"/>
-  <circle cx="164" cy="86" r="3" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.4"/>
-  <!-- Table + Mug (4) -->
-  <rect x="184" y="64" width="44" height="6" rx="2" fill="#FDBA74" stroke="#9A3412" stroke-width="1.4"/>
-  <line x1="190" y1="70" x2="190" y2="96" stroke="#9A3412" stroke-width="2"/>
-  <line x1="222" y1="70" x2="222" y2="96" stroke="#9A3412" stroke-width="2"/>
-  <rect x="198" y="51" width="13" height="13" rx="2" fill="#38BDF8" stroke="#0369A1" stroke-width="1.3"/>
-  <path d="M211 54 Q216 54 216 58 Q216 61 211 61" fill="none" stroke="#0369A1" stroke-width="1.4"/>
-  <!-- Snowman (5) -->
-  <circle cx="252" cy="84" r="13" fill="#FFFFFF" stroke="#475569" stroke-width="1.5"/>
-  <circle cx="252" cy="65" r="9" fill="#FFFFFF" stroke="#475569" stroke-width="1.5"/>
-  <circle cx="249" cy="63" r="1.2" fill="#1E293B"/><circle cx="255" cy="63" r="1.2" fill="#1E293B"/>
-  <polygon points="252,66 259,68 252,69" fill="#F97316"/>
-  <rect x="245" y="52" width="14" height="5" fill="#1E293B"/>
-  <!-- Rug -->
-  <ellipse cx="140" cy="108" rx="68" ry="8" fill="#FEF3C7" stroke="#E87A1E" stroke-width="1.2"/>
-</svg>
+            <img src="assets/hidden-dragonite-official-v5.jpg" alt="공식 망나뇽 크리스마스 눈밭 숨은그림찾기">
           </div>
           <div class="hidden-list-box">
             <ul class="hidden-list">
-              <li><span class="chk"></span> 반짝이는 별</li>
+              <li><span class="chk"></span> 몬스터볼</li>
               <li><span class="chk"></span> 선물상자</li>
-              <li><span class="chk"></span> 빨간 공</li>
-              <li><span class="chk"></span> 파란 머그컵</li>
+              <li><span class="chk"></span> 반짝이는 랜턴</li>
+              <li><span class="chk"></span> 나무 썰매</li>
+              <li><span class="chk"></span> 크리스마스 양말</li>
               <li><span class="chk"></span> 눈사람</li>
-              <li><span class="chk"></span> 노란 종</li>
             </ul>
             <div class="hidden-score">
               <div>찾은 개수: &nbsp;□ / 6</div>
@@ -1181,7 +1147,7 @@
 
     <div class="play-card">
       <div class="play-head">
-        <span class="play-title">🌀 미로찾기</span>
+        <span class="play-title">🌀 망나뇽 미로찾기</span>
         <span class="play-hint">출발 → 슈퍼문 도착!</span>
       </div>
       <div class="play-body">
