@@ -1,0 +1,1320 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kim Paper A4 1페이지 샘플 양식</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@700;800&family=Noto+Sans+KR:wght@400;600;700;900&family=Noto+Serif+KR:wght@600;700;900&display=swap" rel="stylesheet">
+<style>
+
+  @page {
+    size: A4 portrait;
+    margin: 0;
+  }
+  
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  html, body {
+    width: 210mm;
+    height: 297mm;
+    background: #FFFFFF;
+    color: #1E293B;
+    font-family: 'Noto Sans KR', 'NanumGothic', sans-serif;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .page > * { flex-shrink: 0; }
+  .page {
+    width: 210mm;
+    height: 297mm;
+    padding: 4.5mm 8mm 4mm 8mm;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+    background: #FFFFFF;
+  }
+
+  /* 1. MASTHEAD: Readable New York Times Classic Style on White */
+  .masthead {
+    background: #FFFFFF;
+    color: #111111;
+    padding-top: 0.4mm;
+  }
+  .nyt-top-rule {
+    border-top: 0.6pt solid #111111;
+    margin-bottom: 0.4mm;
+  }
+  .masthead-banner {
+    display: grid;
+    grid-template-columns: 45mm 1fr 45mm;
+    align-items: center;
+    padding: 0.3mm 0 0.2mm 0;
+  }
+  .mast-left, .mast-right {
+    display: flex;
+    align-items: center;
+    font-family: 'Noto Serif KR', 'NanumMyeongjo', serif;
+    color: #111111;
+  }
+  .mast-left { justify-content: flex-start; }
+  .mast-right { justify-content: flex-end; }
+  .ear {
+    border: 0.7pt solid #111111;
+    padding: 0.7mm 2mm;
+    text-align: center;
+    font-size: 6.8pt;
+    font-weight: 700;
+    line-height: 1.3;
+    letter-spacing: 0.2px;
+  }
+  .ear .ear-small {
+    display: block;
+    font-family: 'Noto Serif KR', Georgia, serif;
+    font-size: 6.2pt;
+    letter-spacing: 1.3px;
+    font-weight: 600;
+  }
+  .mast-title {
+    font-family: 'Grenze Gotisch', Georgia, serif;
+    font-size: 32pt;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    line-height: 0.98;
+    color: #111111;
+    text-align: center;
+    padding-bottom: 0.5mm;
+  }
+  .nyt-double-rule {
+    border-top: 1.6pt solid #111111;
+    border-bottom: 0.6pt solid #111111;
+    height: 1.1mm;
+    margin-top: 0.5mm;
+  }
+  .meta-bar {
+    background: #FFFFFF;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    padding: 0.9mm 0.5mm 0.8mm 0.5mm;
+    font-family: 'Noto Serif KR', 'NanumMyeongjo', serif;
+    font-size: 7.7pt;
+    font-weight: 600;
+    color: #111111;
+    border-bottom: 0.6pt solid #111111;
+  }
+  .meta-bar span:nth-child(1) { text-align: left; }
+  .meta-bar span:nth-child(2) { text-align: center; }
+  .meta-bar span:nth-child(3) { text-align: right; }
+
+
+  /* v3: today info strip */
+  .today-strip {
+    display: grid;
+    grid-template-columns: 1.05fr 1.15fr 1.1fr;
+    gap: 2.2mm;
+    margin-top: 1.8mm;
+  }
+  .today-card {
+    border-radius: 7px;
+    padding: 1.1mm 2mm 1.2mm 2mm;
+    border: 0.9pt solid #F59E0B;
+    background: #FFFBF2;
+  }
+  .today-card.teal { border-color: #0D9488; background: #F0FDFA; }
+  .today-card.cream { border-color: #E87A1E; background: #FEF3C7; }
+  .today-label {
+    font-size: 7.2pt;
+    font-weight: 900;
+    color: #C25E0A;
+    margin-bottom: 0.5mm;
+    display: flex;
+    align-items: center;
+    gap: 1mm;
+  }
+  .today-card.teal .today-label { color: #0F766E; }
+  .today-card p {
+    font-size: 6.6pt;
+    line-height: 1.28;
+    color: #1E293B;
+    word-break: keep-all;
+  }
+  .today-card .han { font-family: 'Noto Serif KR', serif; font-weight: 700; }
+
+  /* v3: photos */
+  .article-cols p { break-inside: avoid; }
+  .moon-photo {
+    float: right;
+    display: block;
+    background: #FFFFFF;
+    position: relative;
+    z-index: 1;
+    width: 24mm;
+    margin: 0 0 1mm 2mm;
+    text-align: center;
+  }
+  .moon-photo img {
+    width: 24mm;
+    height: 24mm;
+    object-fit: cover;
+    border-radius: 4px;
+    border: 0.8pt solid #E87A1E;
+    display: block;
+  }
+  .photo-cap {
+    font-size: 5.9pt;
+    line-height: 1.25;
+    color: #475569;
+    margin-top: 0.5mm;
+    word-break: keep-all;
+  }
+  .seal-photo {
+    margin-top: 1.4mm;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+  .seal-photo img {
+    width: 100%;
+    flex: 1;
+    min-height: 14mm;
+    max-height: 19mm;
+    object-fit: cover;
+    object-position: 60% 55%;
+    border-radius: 5px;
+    border: 0.8pt solid #0D9488;
+    display: block;
+  }
+
+  /* 2. WEATHER STRIP (Dragonite Warm Cream + Orange + Teal) */
+  .weather-strip {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #FFFBF2;
+    border: 1.1pt solid #E87A1E;
+    border-radius: 8px;
+    padding: 1.4mm 3mm;
+    margin-top: 2mm;
+    font-size: 7.8pt;
+  }
+  .weather-left {
+    display: flex;
+    align-items: center;
+    gap: 2mm;
+    font-weight: 600;
+    color: #1E293B;
+  }
+  .w-badge {
+    background: #E87A1E;
+    color: #FFFFFF;
+    font-weight: 900;
+    font-size: 7.3pt;
+    padding: 0.5mm 2.2mm;
+    border-radius: 5px;
+    white-space: nowrap;
+  }
+  .w-tip {
+    background: #0F766E;
+    color: #FFFFFF;
+    font-size: 7.4pt;
+    font-weight: 700;
+    padding: 0.5mm 2.4mm;
+    border-radius: 5px;
+    white-space: nowrap;
+  }
+
+  /* 3. TOP NEWS + SIDEBAR */
+  .top-section {
+    display: grid;
+    grid-template-columns: 125mm 1fr;
+    gap: 3mm;
+    margin-top: 1.6mm;
+  }
+  .main-story {
+    background: #FFFFFF;
+    border: 1.1pt solid #F5D0A9;
+    border-top: 2.5pt solid #E87A1E;
+    border-radius: 9px;
+    padding: 1.8mm 3mm;
+    display: flex;
+    flex-direction: column;
+  }
+  .kicker-row {
+    display: flex;
+    align-items: center;
+    gap: 2mm;
+    margin-bottom: 1mm;
+  }
+  .kicker {
+    background: #E87A1E;
+    color: #FFFFFF;
+    font-size: 7pt;
+    font-weight: 800;
+    padding: 0.4mm 2.2mm;
+    border-radius: 99px;
+  }
+  .kicker-tag {
+    background: #CCFBF1;
+    color: #0F766E;
+    font-size: 6.8pt;
+    font-weight: 900;
+    padding: 0.4mm 2mm;
+    border-radius: 99px;
+    border: 0.6pt solid #0D9488;
+  }
+  .headline {
+    font-family: 'Noto Serif KR', 'NanumMyeongjo', serif;
+    font-size: 13.4pt;
+    font-weight: 900;
+    line-height: 1.2;
+    letter-spacing: -0.3px;
+    color: #1E293B;
+    margin-bottom: 0.8mm;
+  }
+  .subhead {
+    font-size: 7.9pt;
+    font-weight: 700;
+    color: #C25E0A;
+    margin-bottom: 1.6mm;
+    padding-bottom: 1.2mm;
+    border-bottom: 0.7pt dashed #F59E0B;
+  }
+  .article-cols {
+    column-count: 2;
+    column-gap: 3.8mm;
+    column-rule: 0.6pt solid #FDE68A;
+    font-size: 7.8pt;
+    line-height: 1.38;
+    text-align: left;
+    word-break: keep-all;
+    color: #1E293B;
+    margin-bottom: 1.8mm;
+  }
+  .article-cols p {
+    margin-bottom: 1.2mm;
+    text-indent: 0.4em;
+  }
+  .article-cols p:last-child { margin-bottom: 0; }
+  .sub-boxes {
+    display: grid;
+    grid-template-columns: 1fr 1.15fr;
+    gap: 2.2mm;
+    margin-top: auto;
+  }
+  .sub-box {
+    border-radius: 7px;
+    padding: 1.6mm 2.2mm;
+    background: #FFFBF2;
+    border: 0.9pt solid #F59E0B;
+  }
+  .sub-box.teal-accent {
+    background: #F0FDFA;
+    border: 0.9pt solid #0D9488;
+  }
+  .sub-box-title {
+    font-size: 7.8pt;
+    font-weight: 900;
+    color: #C25E0A;
+    margin-bottom: 0.8mm;
+  }
+  .sub-box.teal-accent .sub-box-title {
+    color: #0F766E;
+  }
+  .sub-box p, .sub-box li {
+    font-size: 7.3pt;
+    line-height: 1.38;
+    word-break: keep-all;
+    color: #1E293B;
+  }
+  .sub-box ol { padding-left: 3.3mm; }
+  .sub-box li { margin-bottom: 0.3mm; }
+
+  /* SIDEBAR: Dragonite Pokedex Friend Card + Mini News */
+  .sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 2.2mm;
+  }
+  .pokedex-card {
+    border: 1.2pt solid #E87A1E;
+    border-radius: 9px;
+    overflow: hidden;
+    background: #FFFFFF;
+  }
+  .pokedex-head {
+    background: linear-gradient(95deg, #E87A1E 0%, #F59E0B 100%);
+    color: #FFFFFF;
+    padding: 1.2mm 2.4mm;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .pokedex-title {
+    font-size: 8pt;
+    font-weight: 900;
+  }
+  .pokedex-badges {
+    display: flex;
+    gap: 1mm;
+    align-items: center;
+  }
+  .p-no {
+    background: #FEF3C7;
+    color: #9A3412;
+    font-size: 6.7pt;
+    font-weight: 900;
+    padding: 0.2mm 1.5mm;
+    border-radius: 99px;
+  }
+  .p-type {
+    background: #0F766E;
+    color: #FFFFFF;
+    font-size: 6.5pt;
+    font-weight: 800;
+    padding: 0.2mm 1.5mm;
+    border-radius: 99px;
+  }
+  .pokedex-body {
+    padding: 1.4mm 2.2mm 1.8mm 2.2mm;
+    text-align: center;
+    background: #FFFDF9;
+  }
+  .friend-img-wrap {
+    width: 100%;
+    height: 19mm;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0.6mm;
+  }
+  .friend-img-wrap img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+  }
+  .friend-name {
+    font-size: 8.8pt;
+    font-weight: 900;
+    color: #1E293B;
+    margin-bottom: 0.5mm;
+  }
+  .friend-desc {
+    font-size: 7.2pt;
+    line-height: 1.35;
+    word-break: keep-all;
+    color: #334155;
+  }
+
+  .mini-card {
+    border: 1.1pt solid #99F6E4;
+    border-radius: 9px;
+    padding: 1.8mm 2.4mm;
+    background: #F0FDFA;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+  }
+  .mini-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1mm;
+    padding-bottom: 0.8mm;
+    border-bottom: 0.8pt solid #0D9488;
+  }
+  .mini-label {
+    font-size: 7.9pt;
+    font-weight: 900;
+    color: #0F766E;
+  }
+  .mini-tag {
+    background: #FEF3C7;
+    color: #9A3412;
+    font-size: 6.7pt;
+    font-weight: 900;
+    padding: 0.2mm 1.6mm;
+    border-radius: 99px;
+    border: 0.5pt solid #E87A1E;
+  }
+  .mini-news-title {
+    font-family: 'Noto Serif KR', serif;
+    font-size: 8.4pt;
+    font-weight: 900;
+    line-height: 1.25;
+    color: #1E293B;
+    margin-bottom: 0.8mm;
+    word-break: keep-all;
+  }
+  .mini-news-body {
+    font-size: 7.25pt;
+    line-height: 1.38;
+    color: #334155;
+    word-break: keep-all;
+  }
+
+  /* 4. MIDDLE PENCIL PLAY ZONE */
+  .play-section {
+    margin-top: 1.6mm;
+    display: grid;
+    grid-template-columns: 115mm 1fr;
+    gap: 3mm;
+  }
+  .play-card {
+    border: 1.2pt solid #0D9488;
+    border-radius: 9px;
+    overflow: hidden;
+    background: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+  }
+  .play-card.orange-frame {
+    border-color: #E87A1E;
+  }
+  .play-head {
+    background: #0F766E;
+    color: #FFFFFF;
+    padding: 1.1mm 2.6mm;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .play-card.orange-frame .play-head {
+    background: #E87A1E;
+  }
+  .play-title {
+    font-size: 8.1pt;
+    font-weight: 900;
+  }
+  .play-hint {
+    background: #FEF3C7;
+    color: #9A3412;
+    font-size: 6.7pt;
+    font-weight: 900;
+    padding: 0.25mm 1.8mm;
+    border-radius: 99px;
+  }
+  .play-body {
+    padding: 1.4mm 2.2mm;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .hidden-wrap {
+    display: grid;
+    grid-template-columns: 73mm 1fr;
+    gap: 2.2mm;
+    align-items: stretch;
+  }
+  .hidden-img-box {
+    border: 1pt solid #E87A1E;
+    border-radius: 6px;
+    overflow: hidden;
+    height: 32mm;
+    background: #FFFBF2;
+  }
+  .hidden-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .hidden-list-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-size: 7.5pt;
+  }
+  .hidden-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8mm;
+  }
+  .hidden-list li {
+    display: flex;
+    align-items: center;
+    gap: 1.3mm;
+    font-weight: 700;
+    color: #1E293B;
+  }
+  .chk {
+    display: inline-block;
+    width: 3.1mm;
+    height: 3.1mm;
+    border: 1.1pt solid #E87A1E;
+    background: #FFFBF2;
+    border-radius: 2px;
+    flex-shrink: 0;
+  }
+  .hidden-score {
+    background: #F0FDFA;
+    border: 0.8pt solid #0D9488;
+    border-radius: 5px;
+    padding: 1mm 1.4mm;
+    display: flex;
+    flex-direction: column;
+    gap: 0.7mm;
+    font-size: 7.1pt;
+    font-weight: 800;
+    color: #0F766E;
+  }
+  .maze-box {
+    height: 32mm;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .maze-box svg {
+    max-width: 100%;
+    max-height: 100%;
+  }
+
+  /* 5. POKEMON & SCIENCE QUIZ CORNER */
+  .quiz-section {
+    margin-top: 1.6mm;
+    border: 1.2pt solid #E87A1E;
+    border-radius: 9px;
+    overflow: hidden;
+    background: #FFFBF2;
+  }
+  .quiz-head {
+    background: #1E293B;
+    color: #FFFFFF;
+    padding: 1.1mm 3mm;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .quiz-head-left {
+    display: flex;
+    align-items: center;
+    gap: 2mm;
+  }
+  .quiz-title {
+    font-size: 8.2pt;
+    font-weight: 900;
+    color: #FDE68A;
+  }
+  .quiz-sub {
+    font-size: 7pt;
+    color: #E2E8F0;
+    font-weight: 600;
+  }
+  .quiz-ans {
+    font-size: 6.3pt;
+    color: #CBD5E1;
+    font-weight: 600;
+  }
+  .quiz-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.3mm 3mm;
+    padding: 1.3mm 2.8mm;
+  }
+  .q-item {
+    background: #FFFFFF;
+    border: 0.8pt solid #F5D0A9;
+    border-radius: 6px;
+    padding: 1.3mm 2mm;
+  }
+  .q-top {
+    display: flex;
+    align-items: baseline;
+    gap: 1.3mm;
+    margin-bottom: 0.7mm;
+  }
+  .q-badge {
+    font-size: 6.4pt;
+    font-weight: 900;
+    padding: 0.2mm 1.4mm;
+    border-radius: 4px;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  .q-badge.poke {
+    background: #E87A1E;
+    color: #FFFFFF;
+  }
+  .q-badge.sci {
+    background: #0F766E;
+    color: #FFFFFF;
+  }
+  .q-text {
+    font-size: 7.45pt;
+    font-weight: 800;
+    color: #1E293B;
+    line-height: 1.28;
+    word-break: keep-all;
+  }
+  .q-opts {
+    display: flex;
+    gap: 3.5mm;
+    font-size: 7.3pt;
+    font-weight: 600;
+    color: #334155;
+    padding-left: 1mm;
+  }
+
+  /* 6. BOTTOM LEARNING & TRACING (3 COLUMNS) */
+  .learn-section {
+    display: grid;
+    grid-template-columns: 1.08fr 1fr 1fr;
+    gap: 2.8mm;
+    margin-top: 1.6mm;
+  }
+  .learn-card {
+    border: 1.1pt solid #E87A1E;
+    border-radius: 9px;
+    overflow: hidden;
+    background: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+  }
+  .learn-card.teal-card {
+    border-color: #0D9488;
+  }
+  .learn-head {
+    background: #FEF3C7;
+    border-bottom: 1pt solid #E87A1E;
+    padding: 1mm 2.4mm;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .learn-card.teal-card .learn-head {
+    background: #CCFBF1;
+    border-bottom-color: #0D9488;
+  }
+  .learn-title {
+    font-size: 7.9pt;
+    font-weight: 900;
+    color: #9A3412;
+  }
+  .learn-card.teal-card .learn-title {
+    color: #0F766E;
+  }
+  .learn-pill {
+    background: #E87A1E;
+    color: #FFFFFF;
+    font-size: 6.4pt;
+    font-weight: 900;
+    padding: 0.2mm 1.5mm;
+    border-radius: 99px;
+  }
+  .learn-card.teal-card .learn-pill {
+    background: #0F766E;
+  }
+  .learn-body {
+    padding: 1.2mm 2.3mm;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+  }
+  .proverb-box {
+    background: #FFFBF2;
+    border: 0.7pt solid #F59E0B;
+    border-radius: 5px;
+    padding: 1.1mm 1.8mm;
+    margin-bottom: 1.2mm;
+  }
+  .proverb-phrase {
+    font-family: 'Noto Serif KR', serif;
+    font-size: 8.3pt;
+    font-weight: 900;
+    color: #1E293B;
+    margin-bottom: 0.3mm;
+  }
+  .proverb-desc {
+    font-size: 6.95pt;
+    line-height: 1.32;
+    color: #1E293B;
+    word-break: keep-all;
+  }
+  .vocab-item {
+    font-size: 6.95pt;
+    line-height: 1.32;
+    margin-bottom: 0.6mm;
+    color: #334155;
+    word-break: keep-all;
+  }
+  .vocab-item:last-child { margin-bottom: 0; }
+  .vocab-word { font-weight: 900; color: #C25E0A; }
+
+  .trace-note {
+    font-size: 6.7pt;
+    color: #475569;
+    margin-bottom: 1.2mm;
+    font-weight: 600;
+  }
+  .kr-lines {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5mm;
+    flex: 1;
+    justify-content: center;
+  }
+  .kr-line {
+    position: relative;
+    height: 9.6mm;
+    border-top: 0.8pt solid #0D9488;
+    border-bottom: 0.8pt solid #0D9488;
+    display: flex;
+    align-items: center;
+    padding-left: 2mm;
+    background: linear-gradient(to bottom, transparent 49%, #CCFBF1 49%, #CCFBF1 51%, transparent 51%);
+  }
+  .kr-trace-text {
+    font-family: 'Noto Sans KR', sans-serif;
+    font-size: 12.6pt;
+    font-weight: 700;
+    color: #C2C9D2;
+    letter-spacing: 0.8px;
+    line-height: 1;
+  }
+
+  .en-lines {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5mm;
+    flex: 1;
+    justify-content: center;
+  }
+  .en-line {
+    position: relative;
+    height: 9.6mm;
+    padding-left: 2mm;
+  }
+  .en-line .l-top {
+    position: absolute; left: 0; right: 0; top: 1.1mm;
+    border-top: 0.7pt solid #F5B87A;
+  }
+  .en-line .l-mid {
+    position: absolute; left: 0; right: 0; top: 4.0mm;
+    border-top: 0.7pt dashed #F5B87A;
+  }
+  .en-line .l-base {
+    position: absolute; left: 0; right: 0; top: 6.9mm;
+    border-top: 1pt solid #E87A1E;
+  }
+  .en-line .l-desc {
+    position: absolute; left: 0; right: 0; top: 9.2mm;
+    border-top: 0.6pt solid #FDE68A;
+  }
+  .en-trace-text {
+    position: absolute;
+    left: 2mm;
+    top: 2.6mm;
+    z-index: 2;
+    font-family: 'Noto Sans KR', Arial, sans-serif;
+    font-size: 12.6pt;
+    font-weight: 600;
+    color: #C2C9D2;
+    letter-spacing: 0.5px;
+    line-height: 1;
+  }
+
+  /* 7. FOOTER */
+  .footer {
+    margin-top: 1.3mm;
+    border-top: 1.4pt solid #E87A1E;
+    padding-top: 1.2mm;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 3mm;
+    font-size: 6.7pt;
+    line-height: 1.35;
+    color: #475569;
+  }
+  .footer-memo strong { color: #1E293B; }
+  .footer-page {
+    background: #1E293B;
+    color: #FDE68A;
+    font-weight: 900;
+    font-size: 7pt;
+    padding: 0.4mm 2mm;
+    border-radius: 4px;
+    white-space: nowrap;
+  }
+
+
+  /* Screen preview wrapper & non-print toolbar */
+  .preview-toolbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: #1E293B;
+    color: #FFFFFF;
+    padding: 10px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    font-family: 'Noto Sans KR', sans-serif;
+    font-size: 13px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.18);
+  }
+  .preview-toolbar .tb-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .preview-toolbar .tb-badge {
+    background: #E87A1E;
+    color: #FFFFFF;
+    font-weight: 800;
+    padding: 3px 9px;
+    border-radius: 99px;
+    font-size: 11px;
+  }
+  .preview-toolbar .tb-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .tb-btn {
+    border: none;
+    border-radius: 8px;
+    padding: 7px 14px;
+    font-weight: 700;
+    font-size: 13px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-family: 'Noto Sans KR', sans-serif;
+  }
+  .tb-btn-primary {
+    background: #F59E0B;
+    color: #111827;
+  }
+  .tb-btn-primary:hover { background: #FBBF24; }
+  .tb-btn-ghost {
+    background: rgba(255,255,255,0.12);
+    color: #F8FAFC;
+  }
+  .tb-btn-ghost:hover { background: rgba(255,255,255,0.22); }
+
+  @media screen {
+    html, body {
+      width: auto;
+      height: auto;
+      min-height: 100vh;
+      background: #E2E8F0;
+    }
+    .sheet-wrap {
+      padding: 20px 12px 40px;
+      display: flex;
+      justify-content: center;
+    }
+    .page {
+      box-shadow: 0 12px 36px rgba(15, 23, 42, 0.22);
+    }
+  }
+  @media print {
+    .preview-toolbar { display: none !important; }
+    .sheet-wrap { padding: 0 !important; display: block !important; }
+    html, body {
+      width: 210mm;
+      height: 297mm;
+      background: #FFFFFF;
+    }
+    .page {
+      box-shadow: none !important;
+      margin: 0 !important;
+    }
+  }
+  .svg-photo {
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+
+</style>
+</head>
+<body>
+<div class="preview-toolbar">
+  <div class="tb-left">
+    <span class="tb-badge">A4 1장 출력 샘플</span>
+    <span>인쇄 설정에서 <strong>용지: A4 · 여백: 없음(0) · 배경 그래픽: 체크</strong>를 선택해 주세요.</span>
+  </div>
+  <div class="tb-actions">
+    <a class="tb-btn tb-btn-ghost" href="./index.html">← 양식 안내</a>
+    <button class="tb-btn tb-btn-primary" onclick="window.print()">🖨️ PDF 저장 / 인쇄</button>
+  </div>
+</div>
+
+<div class="sheet-wrap">
+<div class="page">
+
+  <!-- 1. MASTHEAD -->
+  <header class="masthead">
+    <div class="nyt-top-rule"></div>
+    <div class="masthead-banner">
+      <div class="mast-left">
+        <div class="ear">어린이를 위한<br>어린이 신문<span class="ear-small">KIDS NEWS</span></div>
+      </div>
+      <div class="mast-title">Kim Paper</div>
+      <div class="mast-right">
+        <div class="ear"><span class="ear-small">VOL. 1 · NO. 1</span>우리집 에디션</div>
+      </div>
+    </div>
+    <div class="nyt-double-rule"></div>
+    <div class="meta-bar">
+      <span>제1호 (샘플 양식)</span>
+      <span>2026년 MM월 DD일 요일</span>
+      <span>구독자: 김신문(金新聞 · Kimpaper)</span>
+    </div>
+  </header>
+
+  <!-- 2. WEATHER STRIP -->
+  <section class="weather-strip">
+    <div class="weather-left">
+      <span class="w-badge">오늘 우리 동네 날씨</span>
+      <span>맑고 포근함 · 최저 <strong>2°C</strong> / 최고 <strong>11°C</strong> · 강수확률 <strong>10%</strong> · 미세먼지 <strong style="color:#0F766E;">‘좋음’</strong></span>
+    </div>
+    <div class="w-tip">옷차림 팁: 가벼운 외투를 입고 신나게 뛰어놀아요!</div>
+  </section>
+
+  <!-- 2-b. TODAY INFO STRIP -->
+  <section class="today-strip">
+    <div class="today-card">
+      <div class="today-label">📅 오늘은 어떤 날?</div>
+      <p>오늘의 절기나 기념일을 <strong>한글</strong>(<span class="han">English</span> · <span class="han">漢字</span>)로 함께 알려줘요. 계절이 바뀌는 자연의 변화도 아이 눈높이로 담아요.</p>
+    </div>
+    <div class="today-card teal">
+      <div class="today-label">🚀 오늘의 역사</div>
+      <p><strong>YYYY년 MM월 DD일</strong>, 이 날짜에 실제로 일어났던 신기하고 뜻깊은 역사 사건 1가지를 짧은 이야기로 소개해요.</p>
+    </div>
+    <div class="today-card cream">
+      <div class="today-label">🎂 오늘의 생일 인물</div>
+      <p><strong>홍길동(<span class="han">洪吉童</span> · Hong Gil-dong)</strong> · YYYY년 MM월 DD일생<br>오늘 태어난 역사적 인물의 한글·한자·영문 이름과 업적을 전해요.</p>
+    </div>
+  </section>
+
+  <!-- 3. MAIN STORY + SIDEBAR -->
+  <section class="top-section">
+    <article class="main-story">
+      <div class="kicker-row">
+        <span class="kicker">오늘의 속보</span>
+        <span class="kicker-tag">우주 · 과학</span>
+      </div>
+      <h1 class="headline">오늘 밤하늘에 크고 환한 ‘슈퍼문’이 떠올라요!</h1>
+      <div class="subhead">지구와 가장 가까워지는 보름달 이야기… 해 질 무렵 동쪽 하늘을 살펴봐요!</div>
+
+      <div class="article-cols">
+        <figure class="moon-photo">
+          <svg viewBox="0 0 120 120" class="svg-photo" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="샘플 슈퍼문 일러스트">
+  <defs>
+    <radialGradient id="sky" cx="50%" cy="50%" r="70%"><stop offset="0%" stop-color="#1E3A8A"/><stop offset="100%" stop-color="#0F172A"/></radialGradient>
+    <radialGradient id="moon" cx="42%" cy="38%" r="55%"><stop offset="0%" stop-color="#FFFBEB"/><stop offset="65%" stop-color="#FDE68A"/><stop offset="100%" stop-color="#F59E0B"/></radialGradient>
+  </defs>
+  <rect width="120" height="120" fill="url(#sky)"/>
+  <circle cx="18" cy="20" r="1.4" fill="#FEF08A"/><circle cx="96" cy="18" r="1.6" fill="#FFFFFF"/><circle cx="104" cy="48" r="1.2" fill="#FEF08A"/><circle cx="22" cy="92" r="1.3" fill="#FFFFFF"/><circle cx="95" cy="96" r="1.5" fill="#FEF08A"/>
+  <circle cx="60" cy="58" r="35" fill="#FDE68A" opacity="0.22"/>
+  <circle cx="60" cy="58" r="28" fill="url(#moon)"/>
+  <circle cx="51" cy="49" r="5" fill="#F59E0B" opacity="0.28"/><circle cx="69" cy="64" r="7" fill="#D97706" opacity="0.22"/><circle cx="55" cy="70" r="3.5" fill="#D97706" opacity="0.22"/>
+  <path d="M0 105 Q30 92 60 102 T120 98 L120 120 L0 120 Z" fill="#1E293B"/>
+</svg>
+          <figcaption class="photo-cap">실제 뉴스 사진 자리</figcaption>
+        </figure>
+        <p>오늘 밤하늘에는 평소보다 훨씬 크고 밝게 빛나는 보름달인 <strong>‘슈퍼문’</strong>이 떠올라요. 달이 지구를 타원 모양으로 돌면서 가장 가까워지는 날에만 만날 수 있는 특별한 우주 쇼예요.</p>
+        <p>가장 멀 때보다 달의 크기는 최대 14% 더 커 보이고, 밝기는 약 30%나 더 환하게 빛난답니다. 우리 아이가 좋아하는 우주·자연·동물 분야의 실제 최신 뉴스를 쉬운 해요체로 정리해 드려요.</p>
+        <p>폭력적이거나 자극적인 사건, 어려운 정치 뉴스는 제외하고 아이가 세상을 호기심 가득한 눈으로 바라볼 수 있는 따뜻한 소식만 골라 담아요.</p>
+        <p>기사 속에 나오는 조금 낯선 낱말은 본문에서 쉽게 풀어 쓰고, 하단의 ‘오늘의 낱말’ 코너에서 한 번 더 복습할 수 있어요.</p>
+      </div>
+
+      <div class="sub-boxes">
+        <div class="sub-box">
+          <div class="sub-box-title">💡 왜 그럴까요?</div>
+          <p>달의 크기가 진짜로 커지는 건 아니에요! 달은 지구 주위를 살짝 길쭉한 <strong>타원</strong> 길로 돌아요. 그래서 지구와 가까워질 때 보름달이 뜨면 훨씬 크고 환하게 보인답니다.</p>
+        </div>
+        <div class="sub-box teal-accent">
+          <div class="sub-box-title">✅ 이렇게 해요! 3가지</div>
+          <ol>
+            <li>해 질 무렵 창밖이나 공원에서 동쪽 하늘을 함께 올려다봐요.</li>
+            <li>달이 어떤 모양과 색깔인지 가족과 이야기를 나눠요.</li>
+            <li>저녁 공기가 쌀쌀할 수 있으니 따뜻한 겉옷을 챙겨요.</li>
+          </ol>
+        </div>
+      </div>
+    </article>
+
+    <aside class="sidebar">
+      <div class="pokedex-card">
+        <div class="pokedex-head">
+          <span class="pokedex-title">🧡 오늘의 친구</span>
+          <div class="pokedex-badges">
+            <span class="p-no">NO. 000</span>
+            <span class="p-type">캐릭터 테마</span>
+          </div>
+        </div>
+        <div class="pokedex-body">
+          <div class="friend-img-wrap">
+            <svg viewBox="0 0 120 120" class="svg-photo" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="샘플 캐릭터 일러스트">
+  <rect width="120" height="120" fill="#FFFBF2"/>
+  <circle cx="60" cy="62" r="46" fill="#FEF3C7"/>
+  <!-- Cute friendly orange dragon sample -->
+  <path d="M22 68 Q12 46 34 48 Q38 62 32 74 Z" fill="#0F766E" stroke="#1E293B" stroke-width="2"/>
+  <path d="M98 68 Q108 46 86 48 Q82 62 88 74 Z" fill="#0F766E" stroke="#1E293B" stroke-width="2"/>
+  <ellipse cx="60" cy="76" rx="24" ry="26" fill="#F59E0B" stroke="#1E293B" stroke-width="2"/>
+  <ellipse cx="60" cy="80" rx="15" ry="18" fill="#FEF3C7"/>
+  <line x1="47" y1="76" x2="73" y2="76" stroke="#D97706" stroke-width="1.3"/>
+  <line x1="48" y1="84" x2="72" y2="84" stroke="#D97706" stroke-width="1.3"/>
+  <circle cx="60" cy="46" r="19" fill="#F59E0B" stroke="#1E293B" stroke-width="2"/>
+  <path d="M51 30 Q42 16 48 16" fill="none" stroke="#D97706" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M69 30 Q78 16 72 16" fill="none" stroke="#D97706" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="60,22 56,31 64,31" fill="#FEF3C7" stroke="#1E293B" stroke-width="1.5"/>
+  <circle cx="53" cy="45" r="2.8" fill="#1E293B"/><circle cx="67" cy="45" r="2.8" fill="#1E293B"/>
+  <circle cx="52" cy="44" r="1" fill="#FFFFFF"/><circle cx="66" cy="44" r="1" fill="#FFFFFF"/>
+  <path d="M54 53 Q60 58 66 53" fill="none" stroke="#1E293B" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="47" cy="50" r="3" fill="#FB923C" opacity="0.6"/><circle cx="73" cy="50" r="3" fill="#FB923C" opacity="0.6"/>
+</svg>
+          </div>
+          <div class="friend-name">좋아하는 캐릭터</div>
+          <p class="friend-desc">아이가 좋아하는 캐릭터의 대표 색감으로 신문 전체 디자인을 통일해 흥미를 쑥쑥 높여요!</p>
+        </div>
+      </div>
+
+      <div class="mini-card">
+        <div class="mini-head">
+          <span class="mini-label">📰 작은 뉴스</span>
+          <span class="mini-tag">동물</span>
+        </div>
+        <div class="mini-news-title">눈밭에서 데굴데굴! 신난 동물 친구 이야기</div>
+        <p class="mini-news-body">전 세계 동물원이나 자연에서 전해지는 귀엽고 신기한 최신 소식 1건을 실제 사진과 함께 짧고 재미있게 소개해요.</p>
+        <div class="seal-photo">
+          <svg viewBox="0 0 200 72" class="svg-photo" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="샘플 작은 뉴스 사진">
+  <rect width="200" height="72" fill="#E0F2FE"/>
+  <path d="M0 46 Q50 38 100 45 T200 42 L200 72 L0 72 Z" fill="#FFFFFF"/>
+  <circle cx="30" cy="18" r="3" fill="#FFFFFF" opacity="0.8"/><circle cx="80" cy="12" r="2.5" fill="#FFFFFF" opacity="0.8"/><circle cx="155" cy="16" r="3" fill="#FFFFFF" opacity="0.8"/><circle cx="182" cy="28" r="2" fill="#FFFFFF" opacity="0.8"/>
+  <!-- Cute seal in snow -->
+  <ellipse cx="105" cy="50" rx="28" ry="13" fill="#94A3B8" stroke="#334155" stroke-width="1.8"/>
+  <circle cx="82" cy="44" r="11" fill="#CBD5E1" stroke="#334155" stroke-width="1.8"/>
+  <circle cx="78" cy="42" r="1.8" fill="#0F172A"/><circle cx="85" cy="42" r="1.8" fill="#0F172A"/>
+  <ellipse cx="81.5" cy="46" rx="2.5" ry="1.6" fill="#334155"/>
+  <path d="M130 50 L142 43 L140 54 Z" fill="#94A3B8" stroke="#334155" stroke-width="1.5"/>
+  <text x="12" y="64" font-size="8" fill="#0F766E" font-family="sans-serif" font-weight="700">실제 뉴스 사진 영역 (샘플)</text>
+</svg>
+          <div class="photo-cap">실제 뉴스 사진 영역 (샘플)</div>
+        </div>
+      </div>
+    </aside>
+  </section>
+
+  <!-- 4. MIDDLE PENCIL PLAY ZONE -->
+  <section class="play-section">
+    <div class="play-card orange-frame">
+      <div class="play-head">
+        <span class="play-title">🔍 숨은그림찾기</span>
+        <span class="play-hint">그림 속 6개를 찾아 동그라미!</span>
+      </div>
+      <div class="play-body">
+        <div class="hidden-wrap">
+          <div class="hidden-img-box">
+            <svg viewBox="0 0 280 120" class="svg-photo" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="샘플 숨은그림찾기">
+  <rect width="280" height="120" fill="#FFFDF7"/>
+  <!-- Room background lines -->
+  <line x1="0" y1="88" x2="280" y2="88" stroke="#CBD5E1" stroke-width="1.5"/>
+  <!-- Window with Star (1) -->
+  <rect x="14" y="12" width="54" height="44" rx="4" fill="#EFF6FF" stroke="#475569" stroke-width="1.8"/>
+  <line x1="41" y1="12" x2="41" y2="56" stroke="#475569" stroke-width="1.2"/>
+  <line x1="14" y1="34" x2="68" y2="34" stroke="#475569" stroke-width="1.2"/>
+  <polygon points="27,18 29,23 34,23 30,26 31,31 27,28 23,31 24,26 20,23 25,23" fill="#FBBF24" stroke="#92400E" stroke-width="1"/>
+  <!-- Tree with Bell (6) -->
+  <polygon points="120,14 95,52 145,52" fill="#A7F3D0" stroke="#0F766E" stroke-width="1.6"/>
+  <polygon points="120,34 88,78 152,78" fill="#6EE7B7" stroke="#0F766E" stroke-width="1.6"/>
+  <rect x="114" y="78" width="12" height="14" fill="#B45309"/>
+  <!-- Bell (6) -->
+  <path d="M128 45 Q128 38 134 38 Q140 38 140 45 L142 49 L126 49 Z" fill="#FDE047" stroke="#854D0E" stroke-width="1.2"/>
+  <circle cx="134" cy="50" r="1.8" fill="#854D0E"/>
+  <!-- Gift box (2) -->
+  <rect x="74" y="76" width="24" height="20" rx="2" fill="#FCA5A5" stroke="#991B1B" stroke-width="1.5"/>
+  <line x1="86" y1="76" x2="86" y2="96" stroke="#FEF08A" stroke-width="3"/>
+  <line x1="74" y1="86" x2="98" y2="86" stroke="#FEF08A" stroke-width="3"/>
+  <!-- Ball (3) -->
+  <circle cx="164" cy="86" r="10" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.6"/>
+  <path d="M154 86 A10 10 0 0 1 174 86 Z" fill="#EF4444" stroke="#1E293B" stroke-width="1.4"/>
+  <circle cx="164" cy="86" r="3" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.4"/>
+  <!-- Table + Mug (4) -->
+  <rect x="184" y="64" width="44" height="6" rx="2" fill="#FDBA74" stroke="#9A3412" stroke-width="1.4"/>
+  <line x1="190" y1="70" x2="190" y2="96" stroke="#9A3412" stroke-width="2"/>
+  <line x1="222" y1="70" x2="222" y2="96" stroke="#9A3412" stroke-width="2"/>
+  <rect x="198" y="51" width="13" height="13" rx="2" fill="#38BDF8" stroke="#0369A1" stroke-width="1.3"/>
+  <path d="M211 54 Q216 54 216 58 Q216 61 211 61" fill="none" stroke="#0369A1" stroke-width="1.4"/>
+  <!-- Snowman (5) -->
+  <circle cx="252" cy="84" r="13" fill="#FFFFFF" stroke="#475569" stroke-width="1.5"/>
+  <circle cx="252" cy="65" r="9" fill="#FFFFFF" stroke="#475569" stroke-width="1.5"/>
+  <circle cx="249" cy="63" r="1.2" fill="#1E293B"/><circle cx="255" cy="63" r="1.2" fill="#1E293B"/>
+  <polygon points="252,66 259,68 252,69" fill="#F97316"/>
+  <rect x="245" y="52" width="14" height="5" fill="#1E293B"/>
+  <!-- Rug -->
+  <ellipse cx="140" cy="108" rx="68" ry="8" fill="#FEF3C7" stroke="#E87A1E" stroke-width="1.2"/>
+</svg>
+          </div>
+          <div class="hidden-list-box">
+            <ul class="hidden-list">
+              <li><span class="chk"></span> 반짝이는 별</li>
+              <li><span class="chk"></span> 선물상자</li>
+              <li><span class="chk"></span> 빨간 공</li>
+              <li><span class="chk"></span> 파란 머그컵</li>
+              <li><span class="chk"></span> 눈사람</li>
+              <li><span class="chk"></span> 노란 종</li>
+            </ul>
+            <div class="hidden-score">
+              <div>찾은 개수: &nbsp;□ / 6</div>
+              <div style="display:flex;align-items:center;gap:1.2mm;"><span class="chk"></span> 다 찾았어요!</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="play-card">
+      <div class="play-head">
+        <span class="play-title">🌀 미로찾기</span>
+        <span class="play-hint">출발 → 슈퍼문 도착!</span>
+      </div>
+      <div class="play-body">
+        <div class="maze-box">
+          <svg width="100%" height="100%" viewBox="0 0 314 210" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="0" width="314" height="210" rx="8" fill="#FFFBF2"/>
+  <rect x="40" y="14" width="234" height="182" fill="#FFFFFF"/>
+  <g stroke="#0F766E" stroke-width="2.7" stroke-linecap="round">
+    <line x1="40" y1="14" x2="66" y2="14"/><line x1="66" y1="14" x2="92" y2="14"/><line x1="92" y1="14" x2="118" y2="14"/><line x1="118" y1="14" x2="144" y2="14"/><line x1="118" y1="14" x2="118" y2="40"/><line x1="144" y1="14" x2="170" y2="14"/><line x1="170" y1="14" x2="196" y2="14"/><line x1="196" y1="14" x2="222" y2="14"/><line x1="222" y1="14" x2="248" y2="14"/><line x1="248" y1="14" x2="274" y2="14"/><line x1="274" y1="14" x2="274" y2="40"/><line x1="40" y1="40" x2="66" y2="40"/><line x1="40" y1="40" x2="40" y2="66"/><line x1="66" y1="40" x2="92" y2="40"/><line x1="118" y1="40" x2="118" y2="66"/><line x1="144" y1="40" x2="170" y2="40"/><line x1="170" y1="40" x2="196" y2="40"/><line x1="170" y1="40" x2="170" y2="66"/><line x1="196" y1="40" x2="222" y2="40"/><line x1="196" y1="40" x2="196" y2="66"/><line x1="248" y1="40" x2="248" y2="66"/><line x1="274" y1="40" x2="274" y2="66"/><line x1="40" y1="66" x2="40" y2="92"/><line x1="66" y1="66" x2="92" y2="66"/><line x1="92" y1="66" x2="118" y2="66"/><line x1="92" y1="66" x2="92" y2="92"/><line x1="118" y1="66" x2="144" y2="66"/><line x1="144" y1="66" x2="144" y2="92"/><line x1="170" y1="66" x2="170" y2="92"/><line x1="196" y1="66" x2="196" y2="92"/><line x1="222" y1="66" x2="248" y2="66"/><line x1="248" y1="66" x2="248" y2="92"/><line x1="274" y1="66" x2="274" y2="92"/><line x1="40" y1="92" x2="66" y2="92"/><line x1="40" y1="92" x2="40" y2="118"/><line x1="92" y1="92" x2="92" y2="118"/><line x1="118" y1="92" x2="118" y2="118"/><line x1="170" y1="92" x2="170" y2="118"/><line x1="196" y1="92" x2="222" y2="92"/><line x1="222" y1="92" x2="222" y2="118"/><line x1="248" y1="92" x2="248" y2="118"/><line x1="274" y1="92" x2="274" y2="118"/><line x1="40" y1="118" x2="40" y2="144"/><line x1="66" y1="118" x2="92" y2="118"/><line x1="92" y1="118" x2="92" y2="144"/><line x1="118" y1="118" x2="144" y2="118"/><line x1="144" y1="118" x2="170" y2="118"/><line x1="196" y1="118" x2="196" y2="144"/><line x1="222" y1="118" x2="222" y2="144"/><line x1="248" y1="118" x2="248" y2="144"/><line x1="274" y1="118" x2="274" y2="144"/><line x1="40" y1="144" x2="66" y2="144"/><line x1="40" y1="144" x2="40" y2="170"/><line x1="66" y1="144" x2="66" y2="170"/><line x1="92" y1="144" x2="118" y2="144"/><line x1="118" y1="144" x2="144" y2="144"/><line x1="118" y1="144" x2="118" y2="170"/><line x1="144" y1="144" x2="170" y2="144"/><line x1="170" y1="144" x2="196" y2="144"/><line x1="196" y1="144" x2="222" y2="144"/><line x1="222" y1="144" x2="222" y2="170"/><line x1="248" y1="144" x2="248" y2="170"/><line x1="274" y1="144" x2="274" y2="170"/><line x1="40" y1="170" x2="40" y2="196"/><line x1="40" y1="196" x2="66" y2="196"/><line x1="66" y1="170" x2="92" y2="170"/><line x1="66" y1="196" x2="92" y2="196"/><line x1="92" y1="196" x2="118" y2="196"/><line x1="118" y1="196" x2="144" y2="196"/><line x1="144" y1="170" x2="170" y2="170"/><line x1="144" y1="170" x2="144" y2="196"/><line x1="144" y1="196" x2="170" y2="196"/><line x1="170" y1="170" x2="196" y2="170"/><line x1="170" y1="196" x2="196" y2="196"/><line x1="196" y1="196" x2="222" y2="196"/><line x1="222" y1="196" x2="248" y2="196"/><line x1="248" y1="170" x2="248" y2="196"/><line x1="248" y1="196" x2="274" y2="196"/>
+  </g>
+  <!-- Start badge: 망나뇽 출발 -->
+  <rect x="3" y="15" width="33" height="14" rx="4" fill="#E87A1E"/>
+  <text x="19.5" y="25" text-anchor="middle" font-size="8.2" font-weight="900" fill="#FFFFFF" font-family="Noto Sans CJK KR, sans-serif">출발</text>
+  <polygon points="10,32 24,32 30,36 24,40 10,40" fill="#0D9488"/>
+  <!-- End badge: 슈퍼문 도착 -->
+  <g transform="translate(294, 178)">
+    <circle cx="0" cy="0" r="10.5" fill="#FDE68A" stroke="#E87A1E" stroke-width="1.8"/>
+    <circle cx="-3.5" cy="-2.5" r="2" fill="#F59E0B" opacity="0.65"/>
+    <circle cx="3.5" cy="2" r="2.6" fill="#F59E0B" opacity="0.55"/>
+    <circle cx="1.5" cy="-4.5" r="1.3" fill="#F59E0B" opacity="0.6"/>
+  </g>
+  <rect x="277" y="192" width="34" height="13" rx="4" fill="#0F766E"/>
+  <text x="294" y="201.5" text-anchor="middle" font-size="7.8" font-weight="800" fill="#FFFFFF" font-family="Noto Sans CJK KR, sans-serif">슈퍼문</text>
+</svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. QUIZ CORNER -->
+  <section class="quiz-section">
+    <div class="quiz-head">
+      <div class="quiz-head-left">
+        <span class="quiz-title">🧠 캐릭터 &amp; 상식 퀴즈 코너</span>
+        <span class="quiz-sub">정답 번호에 동그라미를 쳐 봐요!</span>
+      </div>
+      <span class="quiz-ans">정답: Q1 ① · Q2 ② · Q3 ②슈퍼문 · Q4 ②얼음</span>
+    </div>
+    <div class="quiz-grid">
+      <div class="q-item">
+        <div class="q-top">
+          <span class="q-badge poke">캐릭터 Q1</span>
+          <span class="q-text">아이가 좋아하는 캐릭터의 특징을 맞히는 첫 번째 퀴즈 자리예요.</span>
+        </div>
+        <div class="q-opts"><span>① 보기 1</span><span>② 보기 2</span><span>③ 보기 3</span></div>
+      </div>
+      <div class="q-item">
+        <div class="q-top">
+          <span class="q-badge poke">캐릭터 Q2</span>
+          <span class="q-text">좋아하는 캐릭터의 친구나 능력을 맞히는 두 번째 퀴즈 자리예요.</span>
+        </div>
+        <div class="q-opts"><span>① 보기 1</span><span>② 보기 2</span><span>③ 보기 3</span></div>
+      </div>
+      <div class="q-item">
+        <div class="q-top">
+          <span class="q-badge sci">과학 Q3</span>
+          <span class="q-text">지구와 아주 가까워져 더 크고 밝게 보이는 보름달 이름은?</span>
+        </div>
+        <div class="q-opts"><span>① 반달</span><span>② 슈퍼문</span><span>③ 초승달</span></div>
+      </div>
+      <div class="q-item">
+        <div class="q-top">
+          <span class="q-badge sci">상식 Q4</span>
+          <span class="q-text">물이 0도보다 차가워져 단단하게 얼면 무엇이 될까요?</span>
+        </div>
+        <div class="q-opts"><span>① 구름</span><span>② 얼음</span><span>③ 바람</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. BOTTOM LEARNING & WRITING (3 COLUMNS) -->
+  <section class="learn-section">
+    <div class="learn-card">
+      <div class="learn-head">
+        <span class="learn-title">📖 속담 · 낱말</span>
+        <span class="learn-pill">오늘의 배움</span>
+      </div>
+      <div class="learn-body">
+        <div class="proverb-box">
+          <div class="proverb-phrase">“시작이 반이다”</div>
+          <div class="proverb-desc"><strong>뜻:</strong> 첫걸음을 떼면 절반은 해낸 셈이에요. <strong>예:</strong> 신문 읽기도 한 줄부터 시작해 봐요!</div>
+        </div>
+        <div class="vocab-item"><span class="vocab-word">① 슈퍼문:</span> 지구와 가까워져 아주 크게 보이는 보름달이에요.</div>
+        <div class="vocab-item"><span class="vocab-word">② 타원:</span> 동그라미를 살짝 길쭉하게 누른 모양이에요.</div>
+      </div>
+    </div>
+
+    <div class="learn-card teal-card">
+      <div class="learn-head">
+        <span class="learn-title">✍️ 한글 따라쓰기</span>
+        <span class="learn-pill">연필 연습</span>
+      </div>
+      <div class="learn-body">
+        <div class="trace-note">연한 글씨 위를 연필로 또박또박 따라 써 봐요.</div>
+        <div class="kr-lines">
+          <div class="kr-line"><span class="kr-trace-text">반짝반짝 슈퍼문</span></div>
+          <div class="kr-line"><span class="kr-trace-text">오늘도 즐거운 하루</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="learn-card">
+      <div class="learn-head">
+        <span class="learn-title">🔤 영어 따라쓰기</span>
+        <span class="learn-pill">4선지</span>
+      </div>
+      <div class="learn-body">
+        <div class="trace-note">네 줄에 맞춰 천천히 따라 써 봐요.</div>
+        <div class="en-lines">
+          <div class="en-line">
+            <span class="l-top"></span><span class="l-mid"></span><span class="l-base"></span><span class="l-desc"></span>
+            <span class="en-trace-text">Super Moon</span>
+          </div>
+          <div class="en-line">
+            <span class="l-top"></span><span class="l-mid"></span><span class="l-base"></span><span class="l-desc"></span>
+            <span class="en-trace-text">Kim Paper</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. FOOTER -->
+  <footer class="footer">
+    <div class="footer-memo">
+      <strong>엄마·아빠께:</strong> 저녁 식사 뒤 아이와 신문을 함께 읽으며 퀴즈와 따라쓰기를 즐겨 보세요.
+      &nbsp;|&nbsp; <strong>생략한 주요 뉴스:</strong> 정치·경제·자극적 사건 소식은 아이 눈높이에 맞춰 제외했습니다.
+      &nbsp;|&nbsp; <strong>출처:</strong> 기상청 · 최신 어린이 맞춤 뉴스
+    </div>
+    <div class="footer-page">제1호 · 1면</div>
+  </footer>
+
+</div>
+</div>
+</body>
+</html>

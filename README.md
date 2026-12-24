@@ -1,0 +1,7 @@
+# Kim Paper — 우리 아이 맞춤 A4 1장 어린이 신문 양식
+
+누구나 자신의 AI(ChatGPT · Claude · Gemini · Grok 등)에 마스터 프롬프트를 입력해 **우리 아이 맞춤 A4 1페이지 출력용 어린이 신문 PDF**를 만들 수 있는 오픈 양식입니다.
+
+- 🌐 **웹 페이지(1클릭 프롬프트 복사 & 사용법)**: https://aihubos.github.io/kimpaper/
+- 🖨️ **A4 샘플 양식 미리보기 / PDF 인쇄**: https://aihubos.github.io/kimpaper/a4-template.html
+- 📄 **AI 마스터 프롬프트 원문**: [PROMPT.md](./PROMPT.md)
